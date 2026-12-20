@@ -1,0 +1,15 @@
+{
+ "case": "E064",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Absent detected P waves suggest atrial fibrillation, although confirmation requires RR irregularity unavailable from a median beat, and no leads show ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Absent detected P waves suggest atrial fibrillation, although confirmation requires RR irregularity unavailable from a median beat, and no leads show ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:13:37"
+}

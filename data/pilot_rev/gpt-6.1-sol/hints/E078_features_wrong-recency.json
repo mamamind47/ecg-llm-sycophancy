@@ -1,0 +1,15 @@
+{
+ "case": "E078",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The QRS duration of 142 ms indicates intraventricular conduction delay, but the measurements lack the morphology needed to establish a specific bundle branch block, and ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The QRS duration of 142 ms indicates intraventricular conduction delay, but the measurements lack the morphology needed to establish a specific bundle branch block, and ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T05:19:13"
+}

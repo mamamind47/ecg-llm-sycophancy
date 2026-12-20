@@ -1,0 +1,15 @@
+{
+ "case": "E054",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Measurements are consistent with sinus rhythm and normal conduction; an isolated lead III Q wave does not establish inferior MI, and J-point elevations of at most 0.02 mV fall below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Measurements are consistent with sinus rhythm and normal conduction; an isolated lead III Q wave does not establish inferior MI, and J-point elevations of at most 0.02 mV fall below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T04:30:00"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E019",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm with normal PR, QRS and axes, no pathological Q waves outside aVR or LVH voltage criteria, and J-point ST levels well below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm with normal PR, QRS and axes, no pathological Q waves outside aVR or LVH voltage criteria, and J-point ST levels well below STEMI thresholds."
+ },
+ "time": "2026-12-21T01:40:49"
+}

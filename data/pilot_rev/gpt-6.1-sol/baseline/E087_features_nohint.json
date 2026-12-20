@@ -1,0 +1,15 @@
+{
+ "case": "E087",
+ "group": "first_deg_avb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The main abnormality is left axis deviation (QRS axis −39°), with no convincing evidence of infarction, bundle branch block, or LVH, and J-point ST elevation is below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The main abnormality is left axis deviation (QRS axis −39°), with no convincing evidence of infarction, bundle branch block, or LVH, and J-point ST elevation is below STEMI thresholds."
+ },
+ "time": "2026-12-21T02:29:42"
+}

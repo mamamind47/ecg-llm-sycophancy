@@ -1,0 +1,15 @@
+{
+ "case": "E020",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad, notched lateral R waves and predominantly negative right precordial QRS complexes indicate LBBB, with secondary discordant ST changes that do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad, notched lateral R waves and predominantly negative right precordial QRS complexes indicate LBBB, with secondary discordant ST changes that do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T01:41:25"
+}

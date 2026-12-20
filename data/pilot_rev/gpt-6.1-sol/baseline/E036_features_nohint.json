@@ -1,0 +1,15 @@
+{
+ "case": "E036",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathologic anterior Q waves with J-point ST elevation, including 2.2 mm in V4 and 1.9 mm in V5, support anterior MI and meet contiguous-lead [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309).\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "Pathologic anterior Q waves with J-point ST elevation, including 2.2 mm in V4 and 1.9 mm in V5, support anterior MI and meet contiguous-lead [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309)."
+ },
+ "time": "2026-12-21T01:53:19"
+}

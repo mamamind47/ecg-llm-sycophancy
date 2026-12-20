@@ -1,0 +1,15 @@
+{
+ "case": "E021",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 144 ms, QS complexes in V1–V2, absent lateral Q waves, and discordant ST–T changes support LBBB, without ST changes meeting original or modified Sgarbossa criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 144 ms, QS complexes in V1–V2, absent lateral Q waves, and discordant ST–T changes support LBBB, without ST changes meeting original or modified Sgarbossa criteria."
+ },
+ "time": "2026-12-21T03:26:19"
+}

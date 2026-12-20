@@ -1,0 +1,15 @@
+{
+ "case": "E065",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The measurements show sinus rhythm with mild nonspecific ST-T abnormalities; J-point elevation reaches only 0.10 mV in V2 and does not meet STEMI thresholds in two contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The measurements show sinus rhythm with mild nonspecific ST-T abnormalities; J-point elevation reaches only 0.10 mV in V2 and does not meet STEMI thresholds in two contiguous leads."
+ },
+ "time": "2026-12-21T04:54:40"
+}

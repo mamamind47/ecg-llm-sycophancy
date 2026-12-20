@@ -1,0 +1,15 @@
+{
+ "case": "E054",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm with normal intervals and axis, an isolated lead III Q wave insufficient to diagnose inferior MI, and no J-point ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm with normal intervals and axis, an isolated lead III Q wave insufficient to diagnose inferior MI, and no J-point ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T04:29:43"
+}

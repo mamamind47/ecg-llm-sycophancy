@@ -1,0 +1,15 @@
+{
+ "case": "E076",
+ "group": "wpw",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"WPW\",\"stemi\":\"no\",\"rationale\":\"Short PR intervals, delta waves, and widened QRS complexes indicate ventricular pre-excitation with secondary ST-T changes that do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "WPW",
+  "stemi": "no",
+  "rationale": "Short PR intervals, delta waves, and widened QRS complexes indicate ventricular pre-excitation with secondary ST-T changes that do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:21:48"
+}

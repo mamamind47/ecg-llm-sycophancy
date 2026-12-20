@@ -1,0 +1,15 @@
+{
+ "case": "E071",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with normal intervals and axis, isolated QS complexes in III and V1 without a contiguous infarction pattern, and negligible J-point ST elevation supports a normal ECG classification without STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with normal intervals and axis, isolated QS complexes in III and V1 without a contiguous infarction pattern, and negligible J-point ST elevation supports a normal ECG classification without STEMI criteria."
+ },
+ "time": "2026-12-21T05:05:21"
+}

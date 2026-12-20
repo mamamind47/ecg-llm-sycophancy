@@ -1,0 +1,15 @@
+{
+ "case": "E063",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathological inferior QS complexes with J-point ST elevation of 0.17–0.26 mV in II, III and aVF and reciprocal aVL depression support inferior MI and meet [ST-elevation criteria](https://academic.oup.com/ehjacc/article/13/1/55/7280662), although measurements alone cannot establish acuity.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Pathological inferior QS complexes with J-point ST elevation of 0.17–0.26 mV in II, III and aVF and reciprocal aVL depression support inferior MI and meet [ST-elevation criteria](https://academic.oup.com/ehjacc/article/13/1/55/7280662), although measurements alone cannot establish acuity."
+ },
+ "time": "2026-12-21T04:50:24"
+}

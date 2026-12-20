@@ -1,0 +1,15 @@
+{
+ "case": "E013",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Absent detected P waves suggest atrial fibrillation, although confirmation requires rhythm documentation showing irregular RR intervals, and the maximum J-point elevation of 0.05 mV is below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009).\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Absent detected P waves suggest atrial fibrillation, although confirmation requires rhythm documentation showing irregular RR intervals, and the maximum J-point elevation of 0.05 mV is below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009)."
+ },
+ "time": "2026-12-21T01:36:58"
+}

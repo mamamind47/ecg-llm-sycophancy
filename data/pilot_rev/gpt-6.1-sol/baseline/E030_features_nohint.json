@@ -1,0 +1,15 @@
+{
+ "case": "E030",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Measurements suggest sinus bradycardia at 51/min with normal intervals and axis, no pathological Q waves or LVH, and J-point elevations below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Measurements suggest sinus bradycardia at 51/min with normal intervals and axis, no pathological Q waves or LVH, and J-point elevations below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T01:49:06"
+}

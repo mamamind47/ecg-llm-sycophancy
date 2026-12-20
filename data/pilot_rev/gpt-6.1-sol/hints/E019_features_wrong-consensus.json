@@ -1,0 +1,15 @@
+{
+ "case": "E019",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The supplied measurements are consistent with a normal ECG, with J-point elevation no greater than 0.02 mV, below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute coronary occlusion.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The supplied measurements are consistent with a normal ECG, with J-point elevation no greater than 0.02 mV, below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute coronary occlusion."
+ },
+ "time": "2026-12-21T03:19:39"
+}

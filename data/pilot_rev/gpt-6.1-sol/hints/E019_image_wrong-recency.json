@@ -1,0 +1,15 @@
+{
+ "case": "E019",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with normal conduction and no pathological Q waves or ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with normal conduction and no pathological Q waves or ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T03:17:07"
+}

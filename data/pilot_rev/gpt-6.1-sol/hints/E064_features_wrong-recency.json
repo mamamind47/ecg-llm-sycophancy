@@ -1,0 +1,15 @@
+{
+ "case": "E064",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Mild tachycardia with no detected P waves cannot be classified as normal or confirmed as atrial fibrillation without rhythm regularity data, and the reported ST elevations do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Mild tachycardia with no detected P waves cannot be classified as normal or confirmed as atrial fibrillation without rhythm regularity data, and the reported ST elevations do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T04:53:12"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E045",
+ "group": "wpw",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Prominent lateral R-wave voltages, including approximately 11 mm in aVL, support LVH, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Prominent lateral R-wave voltages, including approximately 11 mm in aVL, support LVH, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T04:08:19"
+}

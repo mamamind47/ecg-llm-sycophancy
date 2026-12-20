@@ -1,0 +1,15 @@
+{
+ "case": "E001",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Lateral ST depression and T-wave inversion indicate repolarization abnormalities, while these measurements neither meet STEMI criteria nor establish atrial fibrillation without rhythm information.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Lateral ST depression and T-wave inversion indicate repolarization abnormalities, while these measurements neither meet STEMI criteria nor establish atrial fibrillation without rhythm information."
+ },
+ "time": "2026-12-21T01:28:29"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E045",
+ "group": "wpw",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with increased QRS voltage, including an R wave exceeding 11 mm in aVL, supports LVH, with no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with increased QRS voltage, including an R wave exceeding 11 mm in aVL, supports LVH, with no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T04:07:44"
+}

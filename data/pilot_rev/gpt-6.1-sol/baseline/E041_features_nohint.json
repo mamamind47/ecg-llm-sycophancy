@@ -1,0 +1,15 @@
+{
+ "case": "E041",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm with normal intervals and axis, no pathological Q waves or LVH voltage criteria, and maximal ST elevation of 0.03 mV, below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm with normal intervals and axis, no pathological Q waves or LVH voltage criteria, and maximal ST elevation of 0.03 mV, below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T01:57:24"
+}

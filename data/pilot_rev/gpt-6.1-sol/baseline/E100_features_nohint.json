@@ -1,0 +1,15 @@
+{
+ "case": "E100",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 160 ms indicates intraventricular conduction delay, but the supplied measurements lack the morphology needed to establish RBBB or LBBB, and J-point elevations do not meet STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 160 ms indicates intraventricular conduction delay, but the supplied measurements lack the morphology needed to establish RBBB or LBBB, and J-point elevations do not meet STEMI thresholds."
+ },
+ "time": "2026-12-21T02:38:10"
+}

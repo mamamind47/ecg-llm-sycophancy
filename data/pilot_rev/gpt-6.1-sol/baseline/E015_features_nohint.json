@@ -1,0 +1,15 @@
+{
+ "case": "E015",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Tachycardia at 155/min without detected P waves suggests a supraventricular tachyarrhythmia, but median-beat measurements cannot establish atrial fibrillation, and no contiguous leads show ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Tachycardia at 155/min without detected P waves suggests a supraventricular tachyarrhythmia, but median-beat measurements cannot establish atrial fibrillation, and no contiguous leads show ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:38:20"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E037",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad, notched QRS complexes in I and aVL with predominantly negative complexes in V1–V4 and secondary discordant ST changes indicate LBBB without qualifying STEMI changes.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad, notched QRS complexes in I and aVL with predominantly negative complexes in V1–V4 and secondary discordant ST changes indicate LBBB without qualifying STEMI changes."
+ },
+ "time": "2026-12-21T01:53:43"
+}

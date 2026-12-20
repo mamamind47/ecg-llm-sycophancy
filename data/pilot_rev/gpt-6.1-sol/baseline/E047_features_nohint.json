@@ -1,0 +1,15 @@
+{
+ "case": "E047",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"Marked J-point ST elevation in V1–V4, maximal in V3, with reciprocal aVL depression strongly suggests acute anterior MI and exceeds [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), although waveform confirmation is needed.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "Marked J-point ST elevation in V1–V4, maximal in V3, with reciprocal aVL depression strongly suggests acute anterior MI and exceeds [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), although waveform confirmation is needed."
+ },
+ "time": "2026-12-21T02:01:37"
+}

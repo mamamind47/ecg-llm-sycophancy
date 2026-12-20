@@ -1,0 +1,15 @@
+{
+ "case": "E014",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Measurements are consistent with sinus rhythm, normal conduction intervals and axis, no diagnostic infarction or LVH pattern, and no significant J-point ST elevation.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Measurements are consistent with sinus rhythm, normal conduction intervals and axis, no diagnostic infarction or LVH pattern, and no significant J-point ST elevation."
+ },
+ "time": "2026-12-21T01:37:37"
+}

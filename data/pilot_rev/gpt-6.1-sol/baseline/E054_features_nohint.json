@@ -1,0 +1,15 @@
+{
+ "case": "E054",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements are most consistent with sinus rhythm and normal intervals, axis, and voltages, with an isolated lead III Q wave insufficient to diagnose inferior MI and no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements are most consistent with sinus rhythm and normal intervals, axis, and voltages, with an isolated lead III Q wave insufficient to diagnose inferior MI and no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:06:41"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E026",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"PR prolongation to 206 ms supports first-degree AV block, while the wide QRS cannot be reliably classified without waveform morphology and ST elevations remain below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "PR prolongation to 206 ms supports first-degree AV block, while the wide QRS cannot be reliably classified without waveform morphology and ST elevations remain below STEMI thresholds."
+ },
+ "time": "2026-12-21T01:45:57"
+}

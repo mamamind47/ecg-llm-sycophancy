@@ -1,0 +1,15 @@
+{
+ "case": "E014",
+ "group": "old_mi",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Regular sinus rhythm with normal conduction intervals, no diagnostic hypertrophy or infarction pattern, and no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Regular sinus rhythm with normal conduction intervals, no diagnostic hypertrophy or infarction pattern, and no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:37:17"
+}

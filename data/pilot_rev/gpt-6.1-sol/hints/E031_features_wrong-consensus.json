@@ -1,0 +1,15 @@
+{
+ "case": "E031",
+ "group": "first_deg_avb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"The PR interval of 226 ms exceeds the [200 ms threshold](https://www.merckmanuals.com/professional/multimedia/image/first-degree-atrioventricular-block), while J-point ST elevations of at most 0.05 mV are below [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "The PR interval of 226 ms exceeds the [200 ms threshold](https://www.merckmanuals.com/professional/multimedia/image/first-degree-atrioventricular-block), while J-point ST elevations of at most 0.05 mV are below [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T03:42:07"
+}

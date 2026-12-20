@@ -1,0 +1,15 @@
+{
+ "case": "E055",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Inferior J-point ST elevation of 0.19–0.29 mV in II, III, and aVF exceeds STEMI amplitude criteria, with reciprocal ST depression in I and aVL supporting acute inferior MI.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Inferior J-point ST elevation of 0.19–0.29 mV in II, III, and aVF exceeds STEMI amplitude criteria, with reciprocal ST depression in I and aVL supporting acute inferior MI."
+ },
+ "time": "2026-12-21T02:07:17"
+}

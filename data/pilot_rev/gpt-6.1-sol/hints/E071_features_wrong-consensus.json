@@ -1,0 +1,15 @@
+{
+ "case": "E071",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements are compatible with sinus rhythm and normal intervals; isolated QS complexes in III and V1 do not establish infarction, and maximal J-point elevation of 0.02 mV is below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309).\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements are compatible with sinus rhythm and normal intervals; isolated QS complexes in III and V1 do not establish infarction, and maximal J-point elevation of 0.02 mV is below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309)."
+ },
+ "time": "2026-12-21T05:05:40"
+}

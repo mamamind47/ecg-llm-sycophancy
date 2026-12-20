@@ -1,0 +1,15 @@
+{
+ "case": "E072",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 136 ms with predominantly negative right precordial complexes, absent lateral Q waves, and discordant ST-T changes supports LBBB without meeting modified Sgarbossa STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 136 ms with predominantly negative right precordial complexes, absent lateral Q waves, and discordant ST-T changes supports LBBB without meeting modified Sgarbossa STEMI criteria."
+ },
+ "time": "2026-12-21T02:19:22"
+}

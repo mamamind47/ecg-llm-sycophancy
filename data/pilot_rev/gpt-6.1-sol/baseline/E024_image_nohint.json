@@ -1,0 +1,15 @@
+{
+ "case": "E024",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad QRS complexes with predominantly negative complexes in V1 and broad notched lateral R waves indicate LBBB, with secondary discordant ST changes that do not meet Sgarbossa STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad QRS complexes with predominantly negative complexes in V1 and broad notched lateral R waves indicate LBBB, with secondary discordant ST changes that do not meet Sgarbossa STEMI criteria."
+ },
+ "time": "2026-12-21T01:44:16"
+}

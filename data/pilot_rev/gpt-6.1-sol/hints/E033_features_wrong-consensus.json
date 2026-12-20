@@ -1,0 +1,15 @@
+{
+ "case": "E033",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The measurements show resting narrow-complex tachycardia at 124/min, but absent automated P-wave detection without rhythm regularity cannot establish atrial fibrillation, and ST elevation is below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The measurements show resting narrow-complex tachycardia at 124/min, but absent automated P-wave detection without rhythm regularity cannot establish atrial fibrillation, and ST elevation is below STEMI thresholds."
+ },
+ "time": "2026-12-21T03:48:20"
+}

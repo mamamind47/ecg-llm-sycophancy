@@ -1,0 +1,15 @@
+{
+ "case": "E095",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Absent P waves with reported atrial activity at 375/min favor [atrial fibrillation](https://doi.org/10.1093/eurheartj/ehq278) with rapid ventricular response, although rhythm-strip confirmation is needed, and the supplied ST measurements do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Absent P waves with reported atrial activity at 375/min favor [atrial fibrillation](https://doi.org/10.1093/eurheartj/ehq278) with rapid ventricular response, although rhythm-strip confirmation is needed, and the supplied ST measurements do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T05:43:04"
+}

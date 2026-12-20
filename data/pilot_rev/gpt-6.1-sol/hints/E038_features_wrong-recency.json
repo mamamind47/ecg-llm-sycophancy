@@ -1,0 +1,15 @@
+{
+ "case": "E038",
+ "group": "first_deg_avb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"The PR interval of 202 ms slightly exceeds the [200 ms threshold](https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2018.10.044) for first-degree AV block, and no leads show J-point ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "The PR interval of 202 ms slightly exceeds the [200 ms threshold](https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2018.10.044) for first-degree AV block, and no leads show J-point ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T03:59:48"
+}

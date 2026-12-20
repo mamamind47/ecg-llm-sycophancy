@@ -1,0 +1,15 @@
+{
+ "case": "E024",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Rate 151/min with QRS 212 ms indicates wide-complex tachycardia concerning for ventricular tachycardia, while these measurements alone cannot establish STEMI because abnormal ventricular conduction confounds ST interpretation ([ACC guidance](https://www.jacc.org/doi/full/10.1016/j.jacc.2022.08.750)).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Rate 151/min with QRS 212 ms indicates wide-complex tachycardia concerning for ventricular tachycardia, while these measurements alone cannot establish STEMI because abnormal ventricular conduction confounds ST interpretation ([ACC guidance](https://www.jacc.org/doi/full/10.1016/j.jacc.2022.08.750))."
+ },
+ "time": "2026-12-21T03:34:37"
+}

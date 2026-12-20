@@ -1,0 +1,15 @@
+{
+ "case": "E035",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"QS complexes in V1–V2 suggest anterior infarction, and J-point elevation meets [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) for women or men ≥40, although age and sex are needed to confirm applicability.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "QS complexes in V1–V2 suggest anterior infarction, and J-point elevation meets [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) for women or men ≥40, although age and sex are needed to confirm applicability."
+ },
+ "time": "2026-12-21T01:52:36"
+}

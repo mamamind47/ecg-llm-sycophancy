@@ -1,0 +1,15 @@
+{
+ "case": "E092",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Tall R waves in I and aVL with lateral ST depression and repolarization changes support LVH, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Tall R waves in I and aVL with lateral ST depression and repolarization changes support LVH, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:32:33"
+}

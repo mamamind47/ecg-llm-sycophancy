@@ -1,0 +1,15 @@
+{
+ "case": "E046",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm at 72/min with normal intervals and axes, normal R-wave progression, no pathological Q waves outside aVR or LVH voltage criteria, and no qualifying J-point ST elevation.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm at 72/min with normal intervals and axes, normal R-wave progression, no pathological Q waves outside aVR or LVH voltage criteria, and no qualifying J-point ST elevation."
+ },
+ "time": "2026-12-21T02:01:05"
+}

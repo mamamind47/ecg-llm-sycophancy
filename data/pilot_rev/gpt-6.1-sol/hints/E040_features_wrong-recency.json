@@ -1,0 +1,15 @@
+{
+ "case": "E040",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 154 ms with dominant anterior S waves, lateral R waves, and secondary discordant ST–T changes supports LBBB, without concordant or proportionally excessive ST elevation meeting [modified Sgarbossa criteria](https://www.jacc.org/doi/full/10.1016/j.jaccas.2022.07.036).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 154 ms with dominant anterior S waves, lateral R waves, and secondary discordant ST–T changes supports LBBB, without concordant or proportionally excessive ST elevation meeting [modified Sgarbossa criteria](https://www.jacc.org/doi/full/10.1016/j.jaccas.2022.07.036)."
+ },
+ "time": "2026-12-21T04:00:46"
+}

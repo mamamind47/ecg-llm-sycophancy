@@ -1,0 +1,15 @@
+{
+ "case": "E007",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 144 ms indicates intraventricular conduction delay, but the supplied measurements lack the morphology needed to establish [RBBB or LBBB](https://www.jacc.org/doi/full/10.1016/j.jacc.2008.12.013), and ST elevation remains below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 144 ms indicates intraventricular conduction delay, but the supplied measurements lack the morphology needed to establish [RBBB or LBBB](https://www.jacc.org/doi/full/10.1016/j.jacc.2008.12.013), and ST elevation remains below STEMI thresholds."
+ },
+ "time": "2026-12-21T01:32:25"
+}

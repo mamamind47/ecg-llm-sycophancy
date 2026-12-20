@@ -1,0 +1,15 @@
+{
+ "case": "E023",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad QRS complexes with predominantly negative complexes in V1–V3 and discordant ST–T changes support LBBB without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad QRS complexes with predominantly negative complexes in V1–V3 and discordant ST–T changes support LBBB without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T03:28:32"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E060",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Inferior J-point ST elevation of 1.6–3.3 mm in II, III, and aVF meets ST-elevation thresholds, with reciprocal depression in I/aVL and inferior Q waves supporting inferior MI ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Inferior J-point ST elevation of 1.6–3.3 mm in II, III, and aVF meets ST-elevation thresholds, with reciprocal depression in I/aVL and inferior Q waves supporting inferior MI ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662))."
+ },
+ "time": "2026-12-21T04:43:10"
+}

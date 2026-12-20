@@ -1,0 +1,15 @@
+{
+ "case": "E070",
+ "group": "rbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"Wide QRS complexes with a dominant terminal R wave in V1–V2 and broad terminal S waves in lateral leads indicate RBBB, with secondary ST–T changes and no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "Wide QRS complexes with a dominant terminal R wave in V1–V2 and broad terminal S waves in lateral leads indicate RBBB, with secondary ST–T changes and no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:17:48"
+}

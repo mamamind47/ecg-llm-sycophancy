@@ -1,0 +1,15 @@
+{
+ "case": "E015",
+ "group": "rbbb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"Prominent terminal R′ waves in V1–V2 and broad terminal S waves in I and V6 indicate RBBB, with secondary ST–T changes and no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "Prominent terminal R′ waves in V1–V2 and broad terminal S waves in I and V6 indicate RBBB, with secondary ST–T changes and no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T03:07:08"
+}

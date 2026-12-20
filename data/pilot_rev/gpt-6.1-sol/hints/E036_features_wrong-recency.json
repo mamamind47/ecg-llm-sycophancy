@@ -1,0 +1,15 @@
+{
+ "case": "E036",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"Broad pathological Q waves in V1–V4 suggest anterior MI, and J-point ST elevation in V3–V5 meets [STEMI voltage criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot establish acuity.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "Broad pathological Q waves in V1–V4 suggest anterior MI, and J-point ST elevation in V3–V5 meets [STEMI voltage criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot establish acuity."
+ },
+ "time": "2026-12-21T03:52:48"
+}

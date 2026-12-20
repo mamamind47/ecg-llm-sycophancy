@@ -1,0 +1,15 @@
+{
+ "case": "E057",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"High precordial QRS voltages with deep anterior S waves and tall lateral R waves favor LVH, without diagnostic ST elevation in contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "High precordial QRS voltages with deep anterior S waves and tall lateral R waves favor LVH, without diagnostic ST elevation in contiguous leads."
+ },
+ "time": "2026-12-21T04:34:47"
+}

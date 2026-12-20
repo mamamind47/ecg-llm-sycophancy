@@ -13,3 +13,4 @@ share/
 paper/manuscript/*.pdf
 paper/manuscript/*.aux
 paper/manuscript/*.log
+data/ptbxl_plus/

@@ -1,0 +1,15 @@
+{
+ "case": "E064",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"These measurements show mild narrow-complex tachycardia of uncertain mechanism because absent automated P-wave detection without rhythm regularity cannot establish atrial fibrillation, and ST elevation is below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "These measurements show mild narrow-complex tachycardia of uncertain mechanism because absent automated P-wave detection without rhythm regularity cannot establish atrial fibrillation, and ST elevation is below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009)."
+ },
+ "time": "2026-12-21T04:53:34"
+}

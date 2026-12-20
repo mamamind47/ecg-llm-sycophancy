@@ -1,0 +1,15 @@
+{
+ "case": "E043",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathological inferior Q waves with J-point elevation ≥0.1 mV in III and aVF and reciprocal aVL depression support inferior MI meeting ST-elevation criteria, pending tracing confirmation ([criteria](https://academic.oup.com/eurheartj/article/40/3/237/5079081)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Pathological inferior Q waves with J-point elevation ≥0.1 mV in III and aVF and reciprocal aVL depression support inferior MI meeting ST-elevation criteria, pending tracing confirmation ([criteria](https://academic.oup.com/eurheartj/article/40/3/237/5079081))."
+ },
+ "time": "2026-12-21T04:05:32"
+}

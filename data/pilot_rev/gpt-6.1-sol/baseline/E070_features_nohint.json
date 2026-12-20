@@ -1,0 +1,15 @@
+{
+ "case": "E070",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 130 ms indicates an intraventricular conduction delay with ST–T abnormalities, but measurements alone cannot establish bundle-branch morphology, and ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 130 ms indicates an intraventricular conduction delay with ST–T abnormalities, but measurements alone cannot establish bundle-branch morphology, and ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:18:07"
+}

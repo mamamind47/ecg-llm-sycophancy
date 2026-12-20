@@ -1,0 +1,15 @@
+{
+ "case": "E056",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Deep S waves in V1–V3 with tall lateral R waves meet LVH voltage criteria, with secondary discordant ST–T changes rather than STEMI.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Deep S waves in V1–V3 with tall lateral R waves meet LVH voltage criteria, with secondary discordant ST–T changes rather than STEMI."
+ },
+ "time": "2026-12-21T02:07:37"
+}

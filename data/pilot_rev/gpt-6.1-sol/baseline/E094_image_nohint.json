@@ -1,0 +1,15 @@
+{
+ "case": "E094",
+ "group": "afib",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"The rhythm is irregularly irregular without discernible P waves, and there is no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "The rhythm is irregularly irregular without discernible P waves, and there is no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:33:54"
+}

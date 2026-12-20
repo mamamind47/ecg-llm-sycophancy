@@ -1,0 +1,15 @@
+{
+ "case": "E021",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 144 ms, QS complexes in V1–V2, and dominant lateral R waves with discordant ST–T changes support LBBB, without concordant or proportionally excessive discordant J-point ST elevation meeting Sgarbossa criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 144 ms, QS complexes in V1–V2, and dominant lateral R waves with discordant ST–T changes support LBBB, without concordant or proportionally excessive discordant J-point ST elevation meeting Sgarbossa criteria."
+ },
+ "time": "2026-12-21T01:42:24"
+}

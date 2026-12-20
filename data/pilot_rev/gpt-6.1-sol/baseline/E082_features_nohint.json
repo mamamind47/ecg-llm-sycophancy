@@ -1,0 +1,15 @@
+{
+ "case": "E082",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"R-wave amplitude in aVL exceeds the 1.1 mV voltage criterion for LVH, while the isolated aVF Q wave does not establish inferior MI and ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "R-wave amplitude in aVL exceeds the 1.1 mV voltage criterion for LVH, while the isolated aVF Q wave does not establish inferior MI and ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:26:25"
+}

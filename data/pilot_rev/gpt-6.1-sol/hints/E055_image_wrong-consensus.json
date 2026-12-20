@@ -1,0 +1,15 @@
+{
+ "case": "E055",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"ST elevation in II, III, and aVF with reciprocal ST depression in I and aVL meets [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "ST elevation in II, III, and aVF with reciprocal ST depression in I and aVL meets [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T04:30:57"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E037",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS widening to 140 ms with dominant anterior S waves, absent lateral Q waves, and secondary discordant ST–T changes supports LBBB without meeting modified Sgarbossa criteria ([ACC](https://www.acc.org/education-and-meetings/patient-case-quizzes/2019/08/06/14/05/aug2019-ecg-of-the-month)).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS widening to 140 ms with dominant anterior S waves, absent lateral Q waves, and secondary discordant ST–T changes supports LBBB without meeting modified Sgarbossa criteria ([ACC](https://www.acc.org/education-and-meetings/patient-case-quizzes/2019/08/06/14/05/aug2019-ecg-of-the-month))."
+ },
+ "time": "2026-12-21T03:56:13"
+}

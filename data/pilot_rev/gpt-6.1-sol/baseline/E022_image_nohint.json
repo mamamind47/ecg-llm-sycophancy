@@ -1,0 +1,15 @@
+{
+ "case": "E022",
+ "group": "normal",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Prominent precordial QRS voltages support left ventricular hypertrophy, without contiguous ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Prominent precordial QRS voltages support left ventricular hypertrophy, without contiguous ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:42:48"
+}

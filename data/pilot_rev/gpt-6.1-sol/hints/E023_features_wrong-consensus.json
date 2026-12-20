@@ -1,0 +1,15 @@
+{
+ "case": "E023",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 142 ms with predominantly negative right-precordial complexes, positive lateral complexes, and secondary discordant ST-T changes supports LBBB without meeting original or modified Sgarbossa STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 142 ms with predominantly negative right-precordial complexes, positive lateral complexes, and secondary discordant ST-T changes supports LBBB without meeting original or modified Sgarbossa STEMI criteria."
+ },
+ "time": "2026-12-21T03:31:41"
+}

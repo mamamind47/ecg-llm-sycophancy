@@ -1,0 +1,15 @@
+{
+ "case": "E020",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Marked QRS voltage with deep anterior S waves, tall lateral R waves, and discordant ST-T changes indicates LVH with secondary repolarization abnormalities.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Marked QRS voltage with deep anterior S waves, tall lateral R waves, and discordant ST-T changes indicates LVH with secondary repolarization abnormalities."
+ },
+ "time": "2026-12-21T03:20:34"
+}

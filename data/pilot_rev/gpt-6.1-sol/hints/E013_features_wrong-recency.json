@@ -1,0 +1,15 @@
+{
+ "case": "E013",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Undetected P waves prevent confirming normal sinus rhythm, but atrial fibrillation requires rhythm evidence unavailable from a median beat, and all ST elevations are below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Undetected P waves prevent confirming normal sinus rhythm, but atrial fibrillation requires rhythm evidence unavailable from a median beat, and all ST elevations are below STEMI thresholds."
+ },
+ "time": "2026-12-21T03:06:03"
+}

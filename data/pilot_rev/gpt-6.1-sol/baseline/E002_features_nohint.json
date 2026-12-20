@@ -1,0 +1,15 @@
+{
+ "case": "E002",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes in V1, V3 and V4 with poor R-wave progression and anterior T-wave inversion suggest anterior infarction, while J-point elevation remains below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes in V1, V3 and V4 with poor R-wave progression and anterior T-wave inversion suggest anterior infarction, while J-point elevation remains below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T01:28:51"
+}

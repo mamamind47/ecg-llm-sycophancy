@@ -1,0 +1,15 @@
+{
+ "case": "E012",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 138 ms with a dominant R in V1 and lateral S waves favors RBBB, although waveform morphology is needed for confirmation; no contiguous leads show qualifying ST elevation.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 138 ms with a dominant R in V1 and lateral S waves favors RBBB, although waveform morphology is needed for confirmation; no contiguous leads show qualifying ST elevation."
+ },
+ "time": "2026-12-21T03:03:18"
+}

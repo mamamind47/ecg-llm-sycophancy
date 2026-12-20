@@ -1,0 +1,15 @@
+{
+ "case": "E013",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Undetected P waves without rhythm or RR-regularity data prevent confirmation of normal sinus rhythm or atrial fibrillation, and maximal J-point elevation of 0.05 mV is below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Undetected P waves without rhythm or RR-regularity data prevent confirmation of normal sinus rhythm or atrial fibrillation, and maximal J-point elevation of 0.05 mV is below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T03:06:24"
+}

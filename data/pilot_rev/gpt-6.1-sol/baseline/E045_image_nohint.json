@@ -1,0 +1,15 @@
+{
+ "case": "E045",
+ "group": "wpw",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"WPW\",\"stemi\":\"no\",\"rationale\":\"Short PR intervals and slurred initial QRS upstrokes (delta waves) indicate ventricular pre-excitation, with secondary ST-T changes that do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "WPW",
+  "stemi": "no",
+  "rationale": "Short PR intervals and slurred initial QRS upstrokes (delta waves) indicate ventricular pre-excitation, with secondary ST-T changes that do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:00:03"
+}

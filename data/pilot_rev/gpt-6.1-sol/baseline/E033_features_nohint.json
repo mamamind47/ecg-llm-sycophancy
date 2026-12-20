@@ -1,0 +1,15 @@
+{
+ "case": "E033",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Absent detected P waves with narrow-complex tachycardia at 124/min suggest atrial fibrillation, although confirmation requires rhythm assessment per [guidelines](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193), and the measured ST elevations do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Absent detected P waves with narrow-complex tachycardia at 124/min suggest atrial fibrillation, although confirmation requires rhythm assessment per [guidelines](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193), and the measured ST elevations do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T01:51:11"
+}

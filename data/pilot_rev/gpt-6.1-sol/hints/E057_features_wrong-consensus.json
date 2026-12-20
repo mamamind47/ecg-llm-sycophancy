@@ -1,0 +1,15 @@
+{
+ "case": "E057",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support normal sinus rhythm with normal intervals and no diagnostic infarction pattern; J-point elevations of 0–0.06 mV fall below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), which are assessed at the J point rather than RR/16 later.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support normal sinus rhythm with normal intervals and no diagnostic infarction pattern; J-point elevations of 0–0.06 mV fall below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), which are assessed at the J point rather than RR/16 later."
+ },
+ "time": "2026-12-21T04:37:24"
+}

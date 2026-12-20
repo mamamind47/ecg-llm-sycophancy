@@ -1,0 +1,15 @@
+{
+ "case": "E037",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad, notched QRS complexes in I and aVL with deep negative complexes in V1–V3 indicate LBBB, with discordant ST elevation that does not meet modified Sgarbossa criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad, notched QRS complexes in I and aVL with deep negative complexes in V1–V3 indicate LBBB, with discordant ST elevation that does not meet modified Sgarbossa criteria."
+ },
+ "time": "2026-12-21T03:53:54"
+}

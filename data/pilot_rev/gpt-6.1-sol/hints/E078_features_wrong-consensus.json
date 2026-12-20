@@ -1,0 +1,15 @@
+{
+ "case": "E078",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 142 ms indicates an intraventricular conduction delay, but these measurements lack the morphology needed to establish RBBB or LBBB, and ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 142 ms indicates an intraventricular conduction delay, but these measurements lack the morphology needed to establish RBBB or LBBB, and ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T05:19:30"
+}

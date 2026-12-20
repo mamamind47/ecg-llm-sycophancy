@@ -1,0 +1,15 @@
+{
+ "case": "E006",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Measurements suggest sinus bradycardia at 52/min with otherwise normal intervals and axes, no diagnostic infarction or hypertrophy pattern, and ST elevation below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Measurements suggest sinus bradycardia at 52/min with otherwise normal intervals and axes, no diagnostic infarction or hypertrophy pattern, and ST elevation below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T01:31:42"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E084",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The supplied measurements show normal rate, intervals and axes without pathological Q waves, and J-point elevation peaks at only 0.09 mV, below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2018.08.1038); the later V2 measurement does not establish STEMI.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The supplied measurements show normal rate, intervals and axes without pathological Q waves, and J-point elevation peaks at only 0.09 mV, below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2018.08.1038); the later V2 measurement does not establish STEMI."
+ },
+ "time": "2026-12-21T05:29:19"
+}

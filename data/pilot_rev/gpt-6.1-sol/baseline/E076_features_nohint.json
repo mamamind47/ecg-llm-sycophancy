@@ -1,0 +1,15 @@
+{
+ "case": "E076",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Measurements suggest sinus rhythm with nonspecific inferior ST depression, without diagnostic infarction Q waves or J-point elevation meeting [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Measurements suggest sinus rhythm with nonspecific inferior ST depression, without diagnostic infarction Q waves or J-point elevation meeting [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T02:22:11"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E024",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad QRS complexes with notched lateral R waves and predominantly negative V1–V3 complexes indicate LBBB, with discordant ST changes that do not meet modified Sgarbossa criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad QRS complexes with notched lateral R waves and predominantly negative V1–V3 complexes indicate LBBB, with discordant ST changes that do not meet modified Sgarbossa criteria."
+ },
+ "time": "2026-12-21T03:32:25"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E072",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS widening to 136 ms, QS/rS complexes in V1–V4, and a dominant R wave in V6 with discordant ST–T changes support LBBB, with no concordant or excessively discordant ST elevation meeting modified Sgarbossa criteria ([AHA](https://www.ahajournals.org/doi/pdf/10.1161/JAHA.120.017119)).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS widening to 136 ms, QS/rS complexes in V1–V4, and a dominant R wave in V6 with discordant ST–T changes support LBBB, with no concordant or excessively discordant ST elevation meeting modified Sgarbossa criteria ([AHA](https://www.ahajournals.org/doi/pdf/10.1161/JAHA.120.017119))."
+ },
+ "time": "2026-12-21T05:06:18"
+}

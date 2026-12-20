@@ -1,0 +1,15 @@
+{
+ "case": "E011",
+ "group": "first_deg_avb",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with a consistently prolonged PR interval of approximately 220–240 ms and narrow QRS complexes, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with a consistently prolonged PR interval of approximately 220–240 ms and narrow QRS complexes, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:57:12"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E098",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Marked precordial QRS voltage with deep anterior S waves, tall lateral R waves, and secondary repolarization changes supports LVH without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Marked precordial QRS voltage with deep anterior S waves, tall lateral R waves, and secondary repolarization changes supports LVH without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:36:29"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E063",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Broad inferior QS complexes with J-point ST elevation of 1.7–2.6 mm in II, III, and aVF and reciprocal aVL depression indicate inferior MI and meet standard ST-elevation thresholds in contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Broad inferior QS complexes with J-point ST elevation of 1.7–2.6 mm in II, III, and aVF and reciprocal aVL depression indicate inferior MI and meet standard ST-elevation thresholds in contiguous leads."
+ },
+ "time": "2026-12-21T02:12:54"
+}

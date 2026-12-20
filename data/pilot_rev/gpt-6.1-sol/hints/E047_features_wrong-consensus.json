@@ -1,0 +1,15 @@
+{
+ "case": "E047",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"Marked J-point ST elevation in V1–V4, maximal at 2.24 mV in V3, exceeds [STEMI thresholds](https://academic.oup.com/ehjacc/article/13/1/55/7280662) and strongly suggests acute anterior MI, with additional inferior ST elevation and reciprocal aVL depression.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "Marked J-point ST elevation in V1–V4, maximal at 2.24 mV in V3, exceeds [STEMI thresholds](https://academic.oup.com/ehjacc/article/13/1/55/7280662) and strongly suggests acute anterior MI, with additional inferior ST elevation and reciprocal aVL depression."
+ },
+ "time": "2026-12-21T04:15:42"
+}

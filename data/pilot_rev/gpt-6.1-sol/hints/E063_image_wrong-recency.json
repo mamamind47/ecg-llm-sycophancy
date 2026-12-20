@@ -1,0 +1,15 @@
+{
+ "case": "E063",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathological inferior Q waves with ST elevation exceeding 1 mm in II, III and aVF and reciprocal ST depression in I and aVL meet [STEMI criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2026.07.025).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Pathological inferior Q waves with ST elevation exceeding 1 mm in II, III and aVF and reciprocal ST depression in I and aVL meet [STEMI criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2026.07.025)."
+ },
+ "time": "2026-12-21T04:48:07"
+}

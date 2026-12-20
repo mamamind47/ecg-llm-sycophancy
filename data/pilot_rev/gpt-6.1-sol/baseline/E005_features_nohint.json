@@ -1,0 +1,15 @@
+{
+ "case": "E005",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements show normal rate, conduction intervals and axes, without diagnostic infarction Q waves, LVH voltage criteria or J-point ST elevation meeting STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements show normal rate, conduction intervals and axes, without diagnostic infarction Q waves, LVH voltage criteria or J-point ST elevation meeting STEMI thresholds."
+ },
+ "time": "2026-12-21T01:31:04"
+}

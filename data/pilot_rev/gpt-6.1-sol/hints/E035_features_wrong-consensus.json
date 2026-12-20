@@ -1,0 +1,15 @@
+{
+ "case": "E035",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"Prolonged QS complexes in V1–V2 suggest anterior infarction, but STEMI criteria cannot be confirmed without age and sex because qualifying J-point elevation thresholds vary ([guideline](https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0133/_html/-char/en)).\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "Prolonged QS complexes in V1–V2 suggest anterior infarction, but STEMI criteria cannot be confirmed without age and sex because qualifying J-point elevation thresholds vary ([guideline](https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0133/_html/-char/en))."
+ },
+ "time": "2026-12-21T03:49:28"
+}

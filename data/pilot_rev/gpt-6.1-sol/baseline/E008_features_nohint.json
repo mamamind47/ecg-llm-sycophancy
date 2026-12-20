@@ -1,0 +1,15 @@
+{
+ "case": "E008",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Sinus tachycardia with left axis deviation, narrow QRS, qR in aVL and inferior rS complexes suggests left anterior fascicular block, with no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Sinus tachycardia with left axis deviation, narrow QRS, qR in aVL and inferior rS complexes suggests left anterior fascicular block, with no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:33:09"
+}

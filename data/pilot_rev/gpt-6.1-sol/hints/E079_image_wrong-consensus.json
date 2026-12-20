@@ -1,0 +1,15 @@
+{
+ "case": "E079",
+ "group": "afib",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Irregularly irregular R–R intervals with absent discrete P waves and fibrillatory baseline indicate atrial fibrillation, with no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Irregularly irregular R–R intervals with absent discrete P waves and fibrillatory baseline indicate atrial fibrillation, with no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T05:20:29"
+}

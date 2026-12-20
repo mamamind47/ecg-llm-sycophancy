@@ -1,0 +1,15 @@
+{
+ "case": "E057",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm with normal intervals and axis, no pathological Q waves or hypertrophy, and J-point elevations below [STEMI thresholds](https://academic.oup.com/ehjacc/article/13/1/55/7280662), regardless of the later ST measurements.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm with normal intervals and axis, no pathological Q waves or hypertrophy, and J-point elevations below [STEMI thresholds](https://academic.oup.com/ehjacc/article/13/1/55/7280662), regardless of the later ST measurements."
+ },
+ "time": "2026-12-21T04:37:05"
+}

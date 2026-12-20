@@ -1,0 +1,15 @@
+{
+ "case": "E065",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The measurements suggest sinus rhythm with mild nonspecific inferolateral ST depression; J-point elevation does not meet [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute MI.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The measurements suggest sinus rhythm with mild nonspecific inferolateral ST depression; J-point elevation does not meet [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute MI."
+ },
+ "time": "2026-12-21T04:54:15"
+}

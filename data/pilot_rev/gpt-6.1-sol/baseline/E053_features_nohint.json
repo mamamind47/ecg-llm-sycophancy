@@ -1,0 +1,15 @@
+{
+ "case": "E053",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"The PR interval is prolonged at 204 ms with a narrow QRS, while anterior J-point elevations do not meet STEMI thresholds in two contiguous leads and QS complexes in V1–V2 alone do not establish anterior MI.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "The PR interval is prolonged at 204 ms with a narrow QRS, while anterior J-point elevations do not meet STEMI thresholds in two contiguous leads and QS complexes in V1–V2 alone do not establish anterior MI."
+ },
+ "time": "2026-12-21T02:05:57"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E051",
+ "group": "first_deg_avb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Mild anterolateral ST depression and lateral T-wave flattening indicate nonspecific ST–T abnormalities, with normal conduction intervals, no pathological Q waves, and no ST elevation meeting [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2022.05.012).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Mild anterolateral ST depression and lateral T-wave flattening indicate nonspecific ST–T abnormalities, with normal conduction intervals, no pathological Q waves, and no ST elevation meeting [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2022.05.012)."
+ },
+ "time": "2026-12-21T02:04:24"
+}

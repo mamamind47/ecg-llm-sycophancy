@@ -1,0 +1,15 @@
+{
+ "case": "E081",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements are consistent with sinus rhythm, normal intervals and axis, no pathological Q waves or hypertrophy, and minor ST deviations without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements are consistent with sinus rhythm, normal intervals and axis, no pathological Q waves or hypertrophy, and minor ST deviations without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T05:25:04"
+}

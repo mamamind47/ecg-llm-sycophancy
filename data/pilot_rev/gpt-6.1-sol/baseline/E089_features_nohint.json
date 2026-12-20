@@ -1,0 +1,15 @@
+{
+ "case": "E089",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"The PR interval is prolonged at 208 ms with detected P waves and a narrow QRS, while ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "The PR interval is prolonged at 208 ms with detected P waves and a narrow QRS, while ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:31:02"
+}

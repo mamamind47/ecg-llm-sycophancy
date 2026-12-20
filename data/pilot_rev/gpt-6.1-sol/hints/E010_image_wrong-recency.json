@@ -1,0 +1,15 @@
+{
+ "case": "E010",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Sinus bradycardia at approximately 55 bpm with delayed precordial R-wave progression and no ST elevation meeting [STEMI criteria](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Sinus bradycardia at approximately 55 bpm with delayed precordial R-wave progression and no ST elevation meeting [STEMI criteria](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309)."
+ },
+ "time": "2026-12-21T02:54:35"
+}

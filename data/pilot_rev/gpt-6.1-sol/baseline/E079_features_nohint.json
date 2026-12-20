@@ -1,0 +1,15 @@
+{
+ "case": "E079",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"High precordial voltage (V1 negative deflection plus V5 R wave = 3.73 mV) with lateral ST depression supports [LVH](https://www.merckmanuals.com/professional/multimedia/table/criteria-for-ecg-diagnosis-of-left-ventricular-hypertrophy), without qualifying ST elevation; absent automated P-wave detection alone cannot establish atrial fibrillation.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "High precordial voltage (V1 negative deflection plus V5 R wave = 3.73 mV) with lateral ST depression supports [LVH](https://www.merckmanuals.com/professional/multimedia/table/criteria-for-ecg-diagnosis-of-left-ventricular-hypertrophy), without qualifying ST elevation; absent automated P-wave detection alone cannot establish atrial fibrillation."
+ },
+ "time": "2026-12-21T02:24:30"
+}

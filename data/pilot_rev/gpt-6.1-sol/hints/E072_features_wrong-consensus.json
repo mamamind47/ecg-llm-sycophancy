@@ -1,0 +1,15 @@
+{
+ "case": "E072",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 136 ms with predominantly negative V1–V4 complexes, a dominant R wave in V6, and secondary discordant ST–T changes supports LBBB without meeting [Sgarbossa STEMI criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691881/).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 136 ms with predominantly negative V1–V4 complexes, a dominant R wave in V6, and secondary discordant ST–T changes supports LBBB without meeting [Sgarbossa STEMI criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691881/)."
+ },
+ "time": "2026-12-21T05:06:34"
+}

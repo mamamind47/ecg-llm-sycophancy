@@ -1,0 +1,15 @@
+{
+ "case": "E061",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"QS complexes in V1–V3 with poor R-wave progression and anterior T-wave inversion support anterior MI, with J-point elevation meeting [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) for women or men ≥40 years, although infarct acuity cannot be determined from measurements alone.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "QS complexes in V1–V3 with poor R-wave progression and anterior T-wave inversion support anterior MI, with J-point elevation meeting [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) for women or men ≥40 years, although infarct acuity cannot be determined from measurements alone."
+ },
+ "time": "2026-12-21T02:11:38"
+}

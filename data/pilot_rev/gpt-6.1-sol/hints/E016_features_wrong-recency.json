@@ -1,0 +1,15 @@
+{
+ "case": "E016",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes in V1–V3 suggest anterior infarction of indeterminate age, while J-point ST elevation does not reach 0.1 mV in two contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes in V1–V3 suggest anterior infarction of indeterminate age, while J-point ST elevation does not reach 0.1 mV in two contiguous leads."
+ },
+ "time": "2026-12-21T03:12:37"
+}

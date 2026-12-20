@@ -1,0 +1,15 @@
+{
+ "case": "E060",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"ST elevation in leads II, III, and aVF with reciprocal ST depression in I and aVL meets criteria for inferior STEMI.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "ST elevation in leads II, III, and aVF with reciprocal ST depression in I and aVL meets criteria for inferior STEMI."
+ },
+ "time": "2026-12-21T02:10:43"
+}

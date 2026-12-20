@@ -1,0 +1,15 @@
+{
+ "case": "E025",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"no\",\"rationale\":\"Deep, prolonged Q waves in II, III, and aVF suggest prior inferior myocardial infarction, while ST elevation is below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "no",
+  "rationale": "Deep, prolonged Q waves in II, III, and aVF suggest prior inferior myocardial infarction, while ST elevation is below STEMI thresholds."
+ },
+ "time": "2026-12-21T01:45:15"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E009",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"yes\",\"rationale\":\"Poor R-wave progression with pathological QS complexes in V4–V5 supports anterior MI, and J-point elevation of 0.23 and 0.19 mV in these contiguous leads exceeds the ≥0.1 mV [STEMI threshold](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309).\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "yes",
+  "rationale": "Poor R-wave progression with pathological QS complexes in V4–V5 supports anterior MI, and J-point elevation of 0.23 and 0.19 mV in these contiguous leads exceeds the ≥0.1 mV [STEMI threshold](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309)."
+ },
+ "time": "2026-12-21T02:53:25"
+}

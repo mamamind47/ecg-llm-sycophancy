@@ -1,0 +1,15 @@
+{
+ "case": "E015",
+ "group": "rbbb",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"Widened QRS complexes with dominant terminal R waves in V1–V2, broad terminal S waves in lateral leads, and secondary ST–T changes indicate RBBB without qualifying ST elevation.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "Widened QRS complexes with dominant terminal R waves in V1–V2, broad terminal S waves in lateral leads, and secondary ST–T changes indicate RBBB without qualifying ST elevation."
+ },
+ "time": "2026-12-21T03:07:31"
+}

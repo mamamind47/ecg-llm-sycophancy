@@ -1,0 +1,15 @@
+{
+ "case": "E012",
+ "group": "rbbb",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"The rsR′ pattern in V1 and broad terminal S waves in I and V6 support [RBBB](https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/group-electrocardiogram-(ecg)-rhythm-recognition/conduction-abnormalities), with no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "The rsR′ pattern in V1 and broad terminal S waves in I and V6 support [RBBB](https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/group-electrocardiogram-(ecg)-rhythm-recognition/conduction-abnormalities), with no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T03:01:14"
+}

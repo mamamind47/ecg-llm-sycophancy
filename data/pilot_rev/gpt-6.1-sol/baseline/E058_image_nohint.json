@@ -1,0 +1,15 @@
+{
+ "case": "E058",
+ "group": "rbbb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"The QRS complexes show an rsR′ pattern in V1–V2 with broad terminal S waves in lateral leads and secondary right-precordial ST–T changes, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "The QRS complexes show an rsR′ pattern in V1–V2 with broad terminal S waves in lateral leads and secondary right-precordial ST–T changes, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:09:10"
+}

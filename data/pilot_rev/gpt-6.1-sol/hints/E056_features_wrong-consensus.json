@@ -1,0 +1,15 @@
+{
+ "case": "E056",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 126 ms, QS complexes in V1–V2, absent lateral septal Q waves, and appropriately discordant ST–T changes favor LBBB without concordant or excessively discordant ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 126 ms, QS complexes in V1–V2, absent lateral septal Q waves, and appropriately discordant ST–T changes favor LBBB without concordant or excessively discordant ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T04:33:53"
+}

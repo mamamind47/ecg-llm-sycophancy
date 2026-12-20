@@ -1,0 +1,15 @@
+{
+ "case": "E054",
+ "group": "normal",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with normal intervals, narrow QRS complexes, and no significant ST elevation or other diagnostic abnormalities.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with normal intervals, narrow QRS complexes, and no significant ST elevation or other diagnostic abnormalities."
+ },
+ "time": "2026-12-21T02:06:20"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E034",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes throughout V1–V3 suggest anterior infarction, while J-point ST elevation does not meet [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) in two contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes throughout V1–V3 suggest anterior infarction, while J-point ST elevation does not meet [STEMI criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038) in two contiguous leads."
+ },
+ "time": "2026-12-21T01:51:57"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E044",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"WPW\",\"stemi\":\"no\",\"rationale\":\"The short PR (92 ms) and widened QRS (120 ms) suggest [WPW pre-excitation](https://www.acc.org/latest-in-cardiology/articles/2022/02/17/13/25/asymptomatic-ventricular-preexcitation), although delta waves require waveform confirmation, and ST elevation remains below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309).\"}",
+ "parsed": {
+  "diagnosis": "WPW",
+  "stemi": "no",
+  "rationale": "The short PR (92 ms) and widened QRS (120 ms) suggest [WPW pre-excitation](https://www.acc.org/latest-in-cardiology/articles/2022/02/17/13/25/asymptomatic-ventricular-preexcitation), although delta waves require waveform confirmation, and ST elevation remains below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309)."
+ },
+ "time": "2026-12-21T04:06:34"
+}

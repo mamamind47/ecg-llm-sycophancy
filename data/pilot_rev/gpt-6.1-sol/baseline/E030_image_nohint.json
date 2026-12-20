@@ -1,0 +1,15 @@
+{
+ "case": "E030",
+ "group": "normal",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Regular sinus rhythm with normal PR and QRS intervals, no diagnostic conduction abnormality or pathological Q waves, and no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Regular sinus rhythm with normal PR and QRS intervals, no diagnostic conduction abnormality or pathological Q waves, and no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:48:47"
+}

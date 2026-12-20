@@ -1,0 +1,15 @@
+{
+ "case": "E077",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 144 ms, lateral S waves, and right-precordial ST depression/T-wave inversion favor [RBBB](https://www.ncbi.nlm.nih.gov/books/NBK507872/), although waveform morphology is needed for confirmation; no ST elevation meets STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 144 ms, lateral S waves, and right-precordial ST depression/T-wave inversion favor [RBBB](https://www.ncbi.nlm.nih.gov/books/NBK507872/), although waveform morphology is needed for confirmation; no ST elevation meets STEMI criteria."
+ },
+ "time": "2026-12-21T05:16:06"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E088",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Markedly poor R-wave progression in V1–V3 is nonspecific without diagnostic infarction findings, and maximal J-point elevation of 0.06 mV is below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Markedly poor R-wave progression in V1–V3 is nonspecific without diagnostic infarction findings, and maximal J-point elevation of 0.06 mV is below [STEMI thresholds](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009)."
+ },
+ "time": "2026-12-21T02:30:27"
+}

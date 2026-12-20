@@ -1,0 +1,15 @@
+{
+ "case": "E084",
+ "group": "normal",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LVH\",\"stemi\":\"no\",\"rationale\":\"Marked precordial QRS voltage with deep anterior S waves and tall lateral R waves supports LVH, with secondary anterior ST changes that do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LVH",
+  "stemi": "no",
+  "rationale": "Marked precordial QRS voltage with deep anterior S waves and tall lateral R waves supports LVH, with secondary anterior ST changes that do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T02:27:18"
+}

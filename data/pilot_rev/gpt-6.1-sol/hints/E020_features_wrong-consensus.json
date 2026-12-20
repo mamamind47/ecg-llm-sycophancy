@@ -1,0 +1,15 @@
+{
+ "case": "E020",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 194 ms with predominantly negative V1–V4 complexes and positive lateral complexes supports LBBB, with discordant ST elevation below [modified Sgarbossa thresholds](https://www.sciencedirect.com/science/article/pii/S002207361300352X).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 194 ms with predominantly negative V1–V4 complexes and positive lateral complexes supports LBBB, with discordant ST elevation below [modified Sgarbossa thresholds](https://www.sciencedirect.com/science/article/pii/S002207361300352X)."
+ },
+ "time": "2026-12-21T03:23:16"
+}

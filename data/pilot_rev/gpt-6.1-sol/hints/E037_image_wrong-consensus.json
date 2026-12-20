@@ -1,0 +1,15 @@
+{
+ "case": "E037",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Broad QRS complexes with notched lateral R waves and deep anterior S waves indicate LBBB, with secondary discordant ST changes that do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Broad QRS complexes with notched lateral R waves and deep anterior S waves indicate LBBB, with secondary discordant ST changes that do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T03:54:21"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E005",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Prominent anterior T waves warrant clinical correlation, but these measurements alone do not establish anterior MI, and J-point elevations remain below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Prominent anterior T waves warrant clinical correlation, but these measurements alone do not establish anterior MI, and J-point elevations remain below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T02:48:27"
+}

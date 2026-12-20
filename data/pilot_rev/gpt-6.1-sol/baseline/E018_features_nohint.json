@@ -1,0 +1,15 @@
+{
+ "case": "E018",
+ "group": "afib",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The measurements show narrow-complex tachycardia without diagnostic J-point ST elevation, but absent detected P waves alone cannot establish atrial fibrillation without rhythm assessment ([guideline](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193)).\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The measurements show narrow-complex tachycardia without diagnostic J-point ST elevation, but absent detected P waves alone cannot establish atrial fibrillation without rhythm assessment ([guideline](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193))."
+ },
+ "time": "2026-12-21T01:40:32"
+}

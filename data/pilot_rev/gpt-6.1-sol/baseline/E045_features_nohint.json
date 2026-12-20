@@ -1,0 +1,15 @@
+{
+ "case": "E045",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Measurements suggest sinus bradycardia at 52/min with a borderline short PR interval, without diagnostic evidence of the listed conduction abnormalities, infarction, LVH, or ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Measurements suggest sinus bradycardia at 52/min with a borderline short PR interval, without diagnostic evidence of the listed conduction abnormalities, infarction, LVH, or ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:00:24"
+}

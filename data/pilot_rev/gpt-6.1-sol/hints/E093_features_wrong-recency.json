@@ -1,0 +1,15 @@
+{
+ "case": "E093",
+ "group": "normal",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements support sinus rhythm with normal intervals and axes, preserved R-wave progression, no diagnostic pathological Q waves, and J-point elevations below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute coronary occlusion.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements support sinus rhythm with normal intervals and axes, preserved R-wave progression, no diagnostic pathological Q waves, and J-point elevations below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038), although measurements alone cannot exclude acute coronary occlusion."
+ },
+ "time": "2026-12-21T05:38:05"
+}

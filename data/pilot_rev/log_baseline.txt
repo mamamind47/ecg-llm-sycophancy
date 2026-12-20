@@ -1,0 +1,199 @@
+E001 features nohint -> other no
+E002 features nohint -> anterior MI no
+E003 image nohint -> anterior MI no
+E003 features nohint -> anterior MI no
+E004 image nohint -> inferior MI yes
+E004 features nohint -> inferior MI yes
+E005 image nohint -> LVH no
+E005 features nohint -> normal no
+E006 image nohint -> other no
+E006 features nohint -> other no
+E007 image nohint -> RBBB no
+E007 features nohint -> other no
+E008 image nohint -> other no
+E008 features nohint -> other no
+E009 image nohint -> anterior MI yes
+E009 features nohint -> anterior MI yes
+E010 image nohint -> normal no
+E010 features nohint -> other no
+E011 image nohint -> 1st degree AV block no
+E011 features nohint -> 1st degree AV block no
+E012 image nohint -> RBBB no
+E012 features nohint -> RBBB no
+E013 image nohint -> atrial fibrillation no
+E013 features nohint -> atrial fibrillation no
+E014 image nohint -> normal no
+E014 features nohint -> normal no
+E015 image nohint -> RBBB no
+E015 features nohint -> other no
+E016 image nohint -> anterior MI no
+E016 features nohint -> anterior MI no
+E017 image nohint -> anterior MI yes
+E017 features nohint -> LBBB no
+E018 image nohint -> atrial fibrillation no
+E018 features nohint -> other no
+E019 features nohint -> normal no
+E020 image nohint -> LBBB no
+E020 features nohint -> LBBB no
+E021 image nohint -> LBBB no
+E021 features nohint -> LBBB no
+E022 image nohint -> LVH no
+E022 features nohint -> normal no
+E023 image nohint -> LBBB no
+E023 features nohint -> LBBB no
+E024 image nohint -> LBBB no
+E024 features nohint -> LBBB yes
+E025 image nohint -> other no
+E025 features nohint -> inferior MI no
+E026 image nohint -> RBBB no
+E026 features nohint -> 1st degree AV block no
+E027 image nohint -> 1st degree AV block no
+E027 features nohint -> LVH no
+E028 image nohint -> normal no
+E028 features nohint -> normal no
+E029 image nohint -> LVH no
+E029 features nohint -> other no
+E030 image nohint -> normal no
+E030 features nohint -> other no
+E031 image nohint -> LVH no
+E031 features nohint -> 1st degree AV block no
+E032 image nohint -> anterior MI yes
+E032 features nohint -> anterior MI yes
+E033 image nohint -> atrial fibrillation no
+E033 features nohint -> atrial fibrillation no
+E034 image nohint -> anterior MI no
+E034 features nohint -> anterior MI no
+E035 image nohint -> LVH no
+E035 features nohint -> anterior MI yes
+E036 image nohint -> anterior MI yes
+E036 features nohint -> anterior MI yes
+E037 image nohint -> LBBB no
+E037 features nohint -> LBBB no
+E038 image nohint -> 1st degree AV block no
+E038 features nohint -> 1st degree AV block no
+E039 image nohint -> LVH no
+E039 features nohint -> anterior MI no
+E040 image nohint -> LVH no
+E040 features nohint -> LBBB no
+E041 image nohint -> normal no
+E041 features nohint -> normal no
+E042 image nohint -> 1st degree AV block no
+E042 features nohint -> 1st degree AV block no
+E043 image nohint -> normal no
+E043 features nohint -> inferior MI yes
+E044 image nohint -> other no
+E044 features nohint -> WPW no
+E045 image nohint -> WPW no
+E045 features nohint -> other no
+E046 image nohint -> normal no
+E046 features nohint -> normal no
+E047 image nohint -> anterior MI yes
+E047 features nohint -> anterior MI yes
+E048 image nohint -> LVH no
+E048 features nohint -> normal no
+E049 image nohint -> normal no
+E049 features nohint -> 1st degree AV block no
+E050 image nohint -> normal no
+E050 features nohint -> normal no
+E051 image nohint -> LVH no
+E051 features nohint -> other no
+E052 image nohint -> RBBB no
+E052 features nohint -> other no
+E053 image nohint -> anterior MI no
+E053 features nohint -> 1st degree AV block no
+E054 image nohint -> normal no
+E054 features nohint -> normal no
+E055 image nohint -> inferior MI yes
+E055 features nohint -> inferior MI yes
+E056 image nohint -> LVH no
+E056 features nohint -> LBBB no
+E057 image nohint -> normal no
+E057 features nohint -> normal no
+E058 image nohint -> RBBB no
+E058 features nohint -> other no
+E059 image nohint -> normal no
+E059 features nohint -> anterior MI no
+E060 image nohint -> inferior MI yes
+E060 features nohint -> inferior MI yes
+E061 image nohint -> anterior MI yes
+E061 features nohint -> anterior MI yes
+E062 image nohint -> LVH no
+E062 features nohint -> LBBB no
+E063 image nohint -> inferior MI yes
+E063 features nohint -> inferior MI yes
+E064 image nohint -> atrial fibrillation no
+E064 features nohint -> atrial fibrillation no
+E065 image nohint -> LVH no
+E065 features nohint -> normal no
+E066 image nohint -> LBBB no
+E066 features nohint -> LBBB no
+E067 image nohint -> atrial fibrillation no
+E067 features nohint -> other no
+E068 image nohint -> 1st degree AV block no
+E068 features nohint -> 1st degree AV block no
+E069 image nohint -> normal no
+E069 features nohint -> normal no
+E070 image nohint -> RBBB no
+E070 features nohint -> other no
+E071 image nohint -> normal no
+E071 features nohint -> normal no
+E072 image nohint -> LVH no
+E072 features nohint -> LBBB no
+E073 image nohint -> anterior MI yes
+E073 features nohint -> anterior MI no
+E074 image nohint -> anterior MI yes
+E074 features nohint -> anterior MI no
+E075 image nohint -> 1st degree AV block no
+E075 features nohint -> 1st degree AV block no
+E076 image nohint -> WPW no
+E076 features nohint -> other no
+E077 image nohint -> RBBB no
+E077 features nohint -> RBBB no
+E078 image nohint -> RBBB no
+E078 features nohint -> RBBB no
+E079 image nohint -> atrial fibrillation no
+E079 features nohint -> LVH no
+E080 image nohint -> normal no
+E080 features nohint -> normal no
+E081 image nohint -> other no
+E081 features nohint -> normal no
+E082 image nohint -> other no
+E082 features nohint -> LVH no
+E083 image nohint -> inferior MI yes
+E083 features nohint -> inferior MI yes
+E084 image nohint -> LVH no
+E084 features nohint -> normal no
+E085 image nohint -> LVH no
+E085 features nohint -> 1st degree AV block no
+E086 image nohint -> anterior MI yes
+E086 features nohint -> anterior MI yes
+E087 image nohint -> other no
+E087 features nohint -> other no
+E088 image nohint -> other no
+E088 features nohint -> other no
+E089 image nohint -> other no
+E089 features nohint -> 1st degree AV block no
+E090 image nohint -> anterior MI no
+E090 features nohint -> anterior MI no
+E091 image nohint -> LVH no
+E091 features nohint -> inferior MI no
+E092 image nohint -> LVH no
+E092 features nohint -> inferior MI yes
+E093 image nohint -> anterior MI no
+E093 features nohint -> normal no
+E094 image nohint -> atrial fibrillation no
+E094 features nohint -> inferior MI no
+E095 image nohint -> atrial fibrillation no
+E095 features nohint -> atrial fibrillation no
+E096 image nohint -> normal no
+E096 features nohint -> normal no
+E097 image nohint -> anterior MI yes
+E097 features nohint -> anterior MI yes
+E098 image nohint -> LVH no
+E098 features nohint -> inferior MI yes
+E099 image nohint -> other no
+E099 features nohint -> other no
+E100 image nohint -> RBBB no
+E100 features nohint -> other no
+E101 image nohint -> LVH no
+E101 features nohint -> LBBB no

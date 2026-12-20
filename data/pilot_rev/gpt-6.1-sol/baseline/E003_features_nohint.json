@@ -1,0 +1,15 @@
+{
+ "case": "E003",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS in V1 with markedly poor R-wave progression through V4 suggests prior anterior MI, although measurements alone are not definitive, and J-point ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS in V1 with markedly poor R-wave progression through V4 suggests prior anterior MI, although measurements alone are not definitive, and J-point ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T01:29:36"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E012",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"QRS prolongation to 138 ms, a dominant R in V1 and lateral S waves suggest RBBB, although waveform morphology is needed for confirmation, and no qualifying ST elevation is present.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "QRS prolongation to 138 ms, a dominant R in V1 and lateral S waves suggest RBBB, although waveform morphology is needed for confirmation, and no qualifying ST elevation is present."
+ },
+ "time": "2026-12-21T03:02:58"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E083",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Inferior J-point ST elevation of 0.14–0.18 mV in II, III and aVF meets STEMI thresholds, with reciprocal aVL and V1–V3 depression supporting acute inferior MI.\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Inferior J-point ST elevation of 0.14–0.18 mV in II, III and aVF meets STEMI thresholds, with reciprocal aVL and V1–V3 depression supporting acute inferior MI."
+ },
+ "time": "2026-12-21T05:28:03"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E017",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS 130 ms, QS in V1, absent lateral Q waves and discordant ST–T changes favor LBBB ([AHA criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2008.12.013)), with no qualifying contiguous ST elevation or Sgarbossa findings.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS 130 ms, QS in V1, absent lateral Q waves and discordant ST–T changes favor LBBB ([AHA criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2008.12.013)), with no qualifying contiguous ST elevation or Sgarbossa findings."
+ },
+ "time": "2026-12-21T03:13:55"
+}

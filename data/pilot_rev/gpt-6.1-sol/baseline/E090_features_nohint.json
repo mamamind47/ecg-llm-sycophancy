@@ -1,0 +1,15 @@
+{
+ "case": "E090",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes across V1–V4 with absent anterior R waves and T-wave inversion suggest anterior infarction of indeterminate age, while J-point ST elevation does not meet STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes across V1–V4 with absent anterior R waves and T-wave inversion suggest anterior infarction of indeterminate age, while J-point ST elevation does not meet STEMI thresholds."
+ },
+ "time": "2026-12-21T02:31:41"
+}

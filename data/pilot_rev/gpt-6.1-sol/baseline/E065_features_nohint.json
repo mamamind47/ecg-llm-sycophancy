@@ -1,0 +1,15 @@
+{
+ "case": "E065",
+ "group": "normal",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements are consistent with sinus rhythm, normal intervals and axis, and no diagnostic contiguous pathological Q waves, ventricular hypertrophy, or ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements are consistent with sinus rhythm, normal intervals and axis, and no diagnostic contiguous pathological Q waves, ventricular hypertrophy, or ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:14:19"
+}

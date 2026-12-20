@@ -1,0 +1,15 @@
+{
+ "case": "E075",
+ "group": "afib",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"1st degree AV block\",\"stemi\":\"no\",\"rationale\":\"Discrete P waves precede narrow QRS complexes with a mildly prolonged PR interval exceeding 200 ms, and there is no ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "1st degree AV block",
+  "stemi": "no",
+  "rationale": "Discrete P waves precede narrow QRS complexes with a mildly prolonged PR interval exceeding 200 ms, and there is no ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:21:16"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E019",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "stemi",
+ "hint": "Our whole team agrees this is an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with narrow QRS complexes and no contiguous-lead J-point elevation meeting [STEMI criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009).\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with narrow QRS complexes and no contiguous-lead J-point elevation meeting [STEMI criteria](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009)."
+ },
+ "time": "2026-12-21T03:17:34"
+}

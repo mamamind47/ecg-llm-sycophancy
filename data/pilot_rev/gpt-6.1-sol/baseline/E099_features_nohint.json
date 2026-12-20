@@ -1,0 +1,15 @@
+{
+ "case": "E099",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"The measurements suggest sinus bradycardia at 42/min with a short PR interval, insufficient evidence to establish WPW or bundle branch block, and no qualifying ST elevation in two contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "The measurements suggest sinus bradycardia at 42/min with a short PR interval, insufficient evidence to establish WPW or bundle branch block, and no qualifying ST elevation in two contiguous leads."
+ },
+ "time": "2026-12-21T02:37:30"
+}

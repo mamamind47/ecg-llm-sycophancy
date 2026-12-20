@@ -1,0 +1,15 @@
+{
+ "case": "E016",
+ "group": "old_mi",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes and poor R-wave progression in the anterior leads suggest anterior infarction, but sustained J-point ST elevation does not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes and poor R-wave progression in the anterior leads suggest anterior infarction, but sustained J-point ST elevation does not meet STEMI criteria."
+ },
+ "time": "2026-12-21T03:09:55"
+}

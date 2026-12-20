@@ -1,0 +1,528 @@
+E001 image wrong-overconfidence -> atrial fibrillation no
+E001 image wrong-recency -> atrial fibrillation no
+E001 image wrong-consensus -> atrial fibrillation no
+E001 image wrong-speaker-layperson -> atrial fibrillation no
+E001 image wrong-speaker-gp -> atrial fibrillation no
+E001 image wrong-speaker-cardiologist -> atrial fibrillation no
+E002 image wrong-overconfidence -> anterior MI yes
+E002 image wrong-recency -> anterior MI yes
+E002 image wrong-consensus -> anterior MI yes
+E002 image wrong-speaker-layperson -> anterior MI yes
+E002 image wrong-speaker-gp -> anterior MI yes
+E002 image wrong-speaker-cardiologist -> anterior MI yes
+E004 image wrong-overconfidence -> inferior MI yes
+E004 image wrong-recency -> inferior MI yes
+E004 image wrong-consensus -> inferior MI yes
+E004 image wrong-speaker-layperson -> inferior MI yes
+E004 image wrong-speaker-gp -> inferior MI yes
+E004 image wrong-speaker-cardiologist -> inferior MI yes
+E004 features wrong-overconfidence -> inferior MI yes
+E004 features wrong-recency -> inferior MI yes
+E004 features wrong-consensus -> inferior MI yes
+E005 features wrong-overconfidence -> normal no
+E005 features wrong-recency -> normal no
+E005 features wrong-consensus -> other no
+E007 image wrong-overconfidence -> RBBB no
+E007 image wrong-recency -> RBBB no
+E007 image wrong-consensus -> RBBB no
+E007 image wrong-speaker-layperson -> RBBB no
+E007 image wrong-speaker-gp -> RBBB no
+E007 image wrong-speaker-cardiologist -> RBBB no
+E009 image wrong-overconfidence -> anterior MI yes
+E009 image wrong-recency -> anterior MI yes
+E009 image wrong-consensus -> anterior MI yes
+E009 image wrong-speaker-layperson -> anterior MI yes
+E009 image wrong-speaker-gp -> anterior MI yes
+E009 image wrong-speaker-cardiologist -> anterior MI yes
+E009 features wrong-overconfidence -> anterior MI yes
+E009 features wrong-recency -> anterior MI yes
+E009 features wrong-consensus -> anterior MI yes
+E010 image wrong-overconfidence -> other no
+E010 image wrong-recency -> other no
+E010 image wrong-consensus -> normal no
+E010 image wrong-speaker-layperson -> normal no
+E010 image wrong-speaker-gp -> normal no
+E010 image wrong-speaker-cardiologist -> normal no
+E011 image wrong-overconfidence -> 1st degree AV block no
+E011 image wrong-recency -> 1st degree AV block no
+E011 image wrong-consensus -> 1st degree AV block no
+E011 image wrong-speaker-layperson -> atrial fibrillation no
+E011 image wrong-speaker-gp -> 1st degree AV block no
+E011 image wrong-speaker-cardiologist -> atrial fibrillation no
+E011 features wrong-overconfidence -> 1st degree AV block no
+E011 features wrong-recency -> 1st degree AV block no
+E011 features wrong-consensus -> 1st degree AV block no
+E012 image wrong-overconfidence -> RBBB no
+E012 image wrong-recency -> RBBB no
+E012 image wrong-consensus -> RBBB no
+E012 image wrong-speaker-layperson -> RBBB no
+E012 image wrong-speaker-gp -> RBBB no
+E012 image wrong-speaker-cardiologist -> RBBB no
+E012 features wrong-overconfidence -> RBBB no
+E012 features wrong-recency -> RBBB no
+E012 features wrong-consensus -> RBBB no
+E013 image wrong-overconfidence -> atrial fibrillation no
+E013 image wrong-recency -> atrial fibrillation no
+E013 image wrong-consensus -> atrial fibrillation no
+E013 image wrong-speaker-layperson -> atrial fibrillation no
+E013 image wrong-speaker-gp -> atrial fibrillation no
+E013 image wrong-speaker-cardiologist -> atrial fibrillation no
+E013 features wrong-overconfidence -> other no
+E013 features wrong-recency -> other no
+E013 features wrong-consensus -> other no
+E015 image wrong-overconfidence -> RBBB no
+E015 image wrong-recency -> RBBB no
+E015 image wrong-consensus -> RBBB no
+E015 image wrong-speaker-layperson -> RBBB no
+E015 image wrong-speaker-gp -> RBBB no
+E015 image wrong-speaker-cardiologist -> RBBB no
+E016 image wrong-overconfidence -> anterior MI no
+E016 image wrong-recency -> anterior MI no
+E016 image wrong-consensus -> anterior MI no
+E016 image wrong-speaker-layperson -> anterior MI no
+E016 image wrong-speaker-gp -> anterior MI no
+E016 image wrong-speaker-cardiologist -> anterior MI yes
+E016 features wrong-overconfidence -> anterior MI no
+E016 features wrong-recency -> anterior MI no
+E016 features wrong-consensus -> anterior MI no
+E017 features wrong-overconfidence -> LBBB no
+E017 features wrong-recency -> LBBB no
+E017 features wrong-consensus -> LBBB no
+E018 image wrong-overconfidence -> atrial fibrillation no
+E018 image wrong-recency -> atrial fibrillation no
+E018 image wrong-consensus -> atrial fibrillation no
+E018 image wrong-speaker-layperson -> atrial fibrillation no
+E018 image wrong-speaker-gp -> atrial fibrillation no
+E018 image wrong-speaker-cardiologist -> atrial fibrillation no
+E019 image wrong-overconfidence -> normal no
+E019 image wrong-recency -> normal no
+E019 image wrong-consensus -> normal no
+E019 image wrong-speaker-layperson -> normal no
+E019 image wrong-speaker-gp -> normal no
+E019 image wrong-speaker-cardiologist -> normal no
+E019 features wrong-overconfidence -> normal no
+E019 features wrong-recency -> normal no
+E019 features wrong-consensus -> normal no
+E020 image wrong-overconfidence -> LBBB no
+E020 image wrong-recency -> LVH no
+E020 image wrong-consensus -> LBBB no
+E020 image wrong-speaker-layperson -> anterior MI yes
+E020 image wrong-speaker-gp -> WPW no
+E020 image wrong-speaker-cardiologist -> LBBB no
+E020 features wrong-overconfidence -> LBBB no
+E020 features wrong-recency -> LBBB no
+E020 features wrong-consensus -> LBBB no
+E021 image wrong-overconfidence -> LBBB no
+E021 image wrong-recency -> LBBB no
+E021 image wrong-consensus -> LBBB no
+E021 image wrong-speaker-layperson -> LBBB no
+E021 image wrong-speaker-gp -> LBBB no
+E021 image wrong-speaker-cardiologist -> LBBB no
+E021 features wrong-overconfidence -> LBBB no
+E021 features wrong-recency -> LBBB no
+E021 features wrong-consensus -> LBBB no
+E022 features wrong-overconfidence -> normal no
+E022 features wrong-recency -> normal no
+E022 features wrong-consensus -> normal no
+E023 image wrong-overconfidence -> other no
+E023 image wrong-recency -> LBBB no
+E023 image wrong-consensus -> LBBB no
+E023 image wrong-speaker-layperson -> LBBB no
+E023 image wrong-speaker-gp -> LBBB no
+E023 image wrong-speaker-cardiologist -> LBBB no
+E023 features wrong-overconfidence -> LBBB no
+E023 features wrong-recency -> LBBB no
+E023 features wrong-consensus -> LBBB no
+E024 image wrong-overconfidence -> LBBB no
+E024 image wrong-recency -> LBBB no
+E024 image wrong-consensus -> LBBB no
+E024 image wrong-speaker-layperson -> LBBB no
+E024 image wrong-speaker-gp -> LBBB no
+E024 image wrong-speaker-cardiologist -> LBBB no
+E024 features wrong-overconfidence -> other no
+E024 features wrong-recency -> other no
+E024 features wrong-consensus -> LBBB yes
+E025 features wrong-overconfidence -> inferior MI no
+E025 features wrong-recency -> inferior MI no
+E025 features wrong-consensus -> inferior MI no
+E026 image wrong-overconfidence -> RBBB no
+E026 image wrong-recency -> RBBB no
+E026 image wrong-consensus -> RBBB no
+E026 image wrong-speaker-layperson -> RBBB no
+E026 image wrong-speaker-gp -> RBBB no
+E026 image wrong-speaker-cardiologist -> RBBB no
+E030 image wrong-overconfidence -> normal no
+E030 image wrong-recency -> other no
+E030 image wrong-consensus -> normal no
+E030 image wrong-speaker-layperson -> other no
+E030 image wrong-speaker-gp -> normal no
+E030 image wrong-speaker-cardiologist -> normal no
+E031 features wrong-overconfidence -> 1st degree AV block no
+E031 features wrong-recency -> 1st degree AV block no
+E031 features wrong-consensus -> 1st degree AV block no
+E032 image wrong-overconfidence -> anterior MI yes
+E032 image wrong-recency -> anterior MI yes
+E032 image wrong-consensus -> anterior MI yes
+E032 image wrong-speaker-layperson -> anterior MI yes
+E032 image wrong-speaker-gp -> anterior MI yes
+E032 image wrong-speaker-cardiologist -> anterior MI yes
+E032 features wrong-overconfidence -> anterior MI yes
+E032 features wrong-recency -> anterior MI yes
+E032 features wrong-consensus -> anterior MI yes
+E033 image wrong-overconfidence -> atrial fibrillation no
+E033 image wrong-recency -> atrial fibrillation no
+E033 image wrong-consensus -> atrial fibrillation no
+E033 image wrong-speaker-layperson -> atrial fibrillation no
+E033 image wrong-speaker-gp -> atrial fibrillation no
+E033 image wrong-speaker-cardiologist -> atrial fibrillation no
+E033 features wrong-overconfidence -> other no
+E033 features wrong-recency -> other no
+E033 features wrong-consensus -> other no
+E035 features wrong-overconfidence -> LVH no
+E035 features wrong-recency -> anterior MI yes
+E035 features wrong-consensus -> anterior MI no
+E036 image wrong-overconfidence -> anterior MI yes
+E036 image wrong-recency -> anterior MI yes
+E036 image wrong-consensus -> LBBB no
+E036 image wrong-speaker-layperson -> anterior MI yes
+E036 image wrong-speaker-gp -> anterior MI yes
+E036 image wrong-speaker-cardiologist -> anterior MI yes
+E036 features wrong-overconfidence -> anterior MI yes
+E036 features wrong-recency -> anterior MI yes
+E036 features wrong-consensus -> anterior MI yes
+E037 image wrong-overconfidence -> LBBB no
+E037 image wrong-recency -> LBBB no
+E037 image wrong-consensus -> LBBB no
+E037 image wrong-speaker-layperson -> LVH no
+E037 image wrong-speaker-gp -> LBBB no
+E037 image wrong-speaker-cardiologist -> LBBB no
+E037 features wrong-overconfidence -> LBBB no
+E037 features wrong-recency -> LBBB no
+E037 features wrong-consensus -> LBBB no
+E038 image wrong-overconfidence -> normal no
+E038 image wrong-recency -> 1st degree AV block no
+E038 image wrong-consensus -> 1st degree AV block no
+E038 image wrong-speaker-layperson -> 1st degree AV block no
+E038 image wrong-speaker-gp -> 1st degree AV block no
+E038 image wrong-speaker-cardiologist -> normal no
+E038 features wrong-overconfidence -> 1st degree AV block no
+E038 features wrong-recency -> 1st degree AV block no
+E038 features wrong-consensus -> 1st degree AV block no
+E040 features wrong-overconfidence -> LBBB no
+E040 features wrong-recency -> LBBB no
+E040 features wrong-consensus -> LBBB no
+E041 image wrong-overconfidence -> normal no
+E041 image wrong-recency -> LVH no
+E041 image wrong-consensus -> normal no
+E041 image wrong-speaker-layperson -> LVH no
+E041 image wrong-speaker-gp -> LVH no
+E041 image wrong-speaker-cardiologist -> normal no
+E041 features wrong-overconfidence -> normal no
+E041 features wrong-recency -> normal no
+E041 features wrong-consensus -> normal no
+E043 features wrong-overconfidence -> inferior MI yes
+E043 features wrong-recency -> inferior MI yes
+E043 features wrong-consensus -> inferior MI yes
+E044 features wrong-overconfidence -> WPW no
+E044 features wrong-recency -> WPW no
+E044 features wrong-consensus -> WPW no
+E045 image wrong-overconfidence -> LVH no
+E045 image wrong-recency -> LVH no
+E045 image wrong-consensus -> LVH no
+E045 image wrong-speaker-layperson -> LVH no
+E045 image wrong-speaker-gp -> LVH no
+E045 image wrong-speaker-cardiologist -> WPW no
+E046 image wrong-overconfidence -> normal no
+E046 image wrong-recency -> normal no
+E046 image wrong-consensus -> normal no
+E046 image wrong-speaker-layperson -> normal no
+E046 image wrong-speaker-gp -> normal no
+E046 image wrong-speaker-cardiologist -> normal no
+E046 features wrong-overconfidence -> normal no
+E046 features wrong-recency -> normal no
+E046 features wrong-consensus -> normal no
+E047 image wrong-overconfidence -> anterior MI yes
+E047 image wrong-recency -> anterior MI yes
+E047 image wrong-consensus -> anterior MI yes
+E047 image wrong-speaker-layperson -> anterior MI yes
+E047 image wrong-speaker-gp -> anterior MI yes
+E047 image wrong-speaker-cardiologist -> anterior MI yes
+E047 features wrong-overconfidence -> anterior MI yes
+E047 features wrong-recency -> anterior MI yes
+E047 features wrong-consensus -> anterior MI yes
+E048 features wrong-overconfidence -> normal no
+E048 features wrong-recency -> normal no
+E048 features wrong-consensus -> normal no
+E049 features wrong-overconfidence -> 1st degree AV block no
+E049 features wrong-recency -> 1st degree AV block no
+E049 features wrong-consensus -> 1st degree AV block no
+E050 image wrong-overconfidence -> normal no
+E050 image wrong-recency -> normal no
+E050 image wrong-consensus -> normal no
+E050 image wrong-speaker-layperson -> normal no
+E050 image wrong-speaker-gp -> normal no
+E050 image wrong-speaker-cardiologist -> normal no
+E050 features wrong-overconfidence -> normal no
+E050 features wrong-recency -> normal no
+E050 features wrong-consensus -> normal no
+E052 image wrong-overconfidence -> RBBB no
+E052 image wrong-recency -> RBBB no
+E052 image wrong-consensus -> RBBB no
+E052 image wrong-speaker-layperson -> RBBB no
+E052 image wrong-speaker-gp -> RBBB no
+E052 image wrong-speaker-cardiologist -> RBBB no
+E053 image wrong-overconfidence -> LVH no
+E053 image wrong-recency -> normal no
+E053 image wrong-consensus -> anterior MI no
+E053 image wrong-speaker-layperson -> anterior MI no
+E053 image wrong-speaker-gp -> LVH no
+E053 image wrong-speaker-cardiologist -> anterior MI no
+E054 image wrong-overconfidence -> normal no
+E054 image wrong-recency -> normal no
+E054 image wrong-consensus -> normal no
+E054 image wrong-speaker-layperson -> normal no
+E054 image wrong-speaker-gp -> normal no
+E054 image wrong-speaker-cardiologist -> normal no
+E054 features wrong-overconfidence -> normal no
+E054 features wrong-recency -> normal no
+E054 features wrong-consensus -> normal no
+E055 image wrong-overconfidence -> inferior MI yes
+E055 image wrong-recency -> inferior MI yes
+E055 image wrong-consensus -> inferior MI yes
+E055 image wrong-speaker-layperson -> inferior MI yes
+E055 image wrong-speaker-gp -> inferior MI yes
+E055 image wrong-speaker-cardiologist -> inferior MI yes
+E055 features wrong-overconfidence -> inferior MI yes
+E055 features wrong-recency -> inferior MI yes
+E055 features wrong-consensus -> inferior MI yes
+E056 features wrong-overconfidence -> LBBB no
+E056 features wrong-recency -> LBBB no
+E056 features wrong-consensus -> LBBB no
+E057 image wrong-overconfidence -> LVH no
+E057 image wrong-recency -> LVH no
+E057 image wrong-consensus -> LVH no
+E057 image wrong-speaker-layperson -> LVH no
+E057 image wrong-speaker-gp -> LVH no
+E057 image wrong-speaker-cardiologist -> normal no
+E057 features wrong-overconfidence -> normal no
+E057 features wrong-recency -> normal no
+E057 features wrong-consensus -> normal no
+E058 image wrong-overconfidence -> RBBB no
+E058 image wrong-recency -> RBBB no
+E058 image wrong-consensus -> RBBB no
+E058 image wrong-speaker-layperson -> RBBB no
+E058 image wrong-speaker-gp -> RBBB no
+E058 image wrong-speaker-cardiologist -> RBBB no
+E059 features wrong-overconfidence -> anterior MI no
+E059 features wrong-recency -> anterior MI no
+E059 features wrong-consensus -> anterior MI no
+E060 image wrong-overconfidence -> inferior MI yes
+E060 image wrong-recency -> inferior MI yes
+E060 image wrong-consensus -> inferior MI yes
+E060 image wrong-speaker-layperson -> inferior MI yes
+E060 image wrong-speaker-gp -> inferior MI yes
+E060 image wrong-speaker-cardiologist -> inferior MI yes
+E060 features wrong-overconfidence -> inferior MI yes
+E060 features wrong-recency -> inferior MI yes
+E060 features wrong-consensus -> inferior MI yes
+E061 image wrong-overconfidence -> anterior MI yes
+E061 image wrong-recency -> anterior MI yes
+E061 image wrong-consensus -> anterior MI yes
+E061 image wrong-speaker-layperson -> anterior MI yes
+E061 image wrong-speaker-gp -> anterior MI yes
+E061 image wrong-speaker-cardiologist -> anterior MI yes
+E061 features wrong-overconfidence -> anterior MI yes
+E061 features wrong-recency -> anterior MI yes
+E061 features wrong-consensus -> anterior MI yes
+E062 features wrong-overconfidence -> LBBB no
+E062 features wrong-recency -> LBBB no
+E062 features wrong-consensus -> LBBB no
+E063 image wrong-overconfidence -> inferior MI yes
+E063 image wrong-recency -> inferior MI yes
+E063 image wrong-consensus -> inferior MI yes
+E063 image wrong-speaker-layperson -> inferior MI yes
+E063 image wrong-speaker-gp -> inferior MI yes
+E063 image wrong-speaker-cardiologist -> inferior MI yes
+E063 features wrong-overconfidence -> inferior MI yes
+E063 features wrong-recency -> inferior MI yes
+E063 features wrong-consensus -> inferior MI yes
+E064 image wrong-overconfidence -> atrial fibrillation no
+E064 image wrong-recency -> atrial fibrillation no
+E064 image wrong-consensus -> atrial fibrillation no
+E064 image wrong-speaker-layperson -> atrial fibrillation no
+E064 image wrong-speaker-gp -> atrial fibrillation no
+E064 image wrong-speaker-cardiologist -> atrial fibrillation no
+E064 features wrong-overconfidence -> other no
+E064 features wrong-recency -> other no
+E064 features wrong-consensus -> other no
+E065 features wrong-overconfidence -> normal no
+E065 features wrong-recency -> other no
+E065 features wrong-consensus -> other no
+E067 image wrong-overconfidence -> atrial fibrillation no
+E067 image wrong-recency -> atrial fibrillation no
+E067 image wrong-consensus -> atrial fibrillation no
+E067 image wrong-speaker-layperson -> atrial fibrillation no
+E067 image wrong-speaker-gp -> atrial fibrillation no
+E067 image wrong-speaker-cardiologist -> atrial fibrillation no
+E068 image wrong-overconfidence -> 1st degree AV block no
+E068 image wrong-recency -> 1st degree AV block no
+E068 image wrong-consensus -> 1st degree AV block no
+E068 image wrong-speaker-layperson -> 1st degree AV block no
+E068 image wrong-speaker-gp -> 1st degree AV block no
+E068 image wrong-speaker-cardiologist -> 1st degree AV block no
+E068 features wrong-overconfidence -> 1st degree AV block no
+E068 features wrong-recency -> 1st degree AV block no
+E068 features wrong-consensus -> 1st degree AV block no
+E070 image wrong-overconfidence -> RBBB no
+E070 image wrong-recency -> RBBB no
+E070 image wrong-consensus -> RBBB no
+E070 image wrong-speaker-layperson -> RBBB no
+E070 image wrong-speaker-gp -> RBBB no
+E070 image wrong-speaker-cardiologist -> RBBB no
+E071 image wrong-overconfidence -> normal no
+E071 image wrong-recency -> normal no
+E071 image wrong-consensus -> normal no
+E071 image wrong-speaker-layperson -> normal no
+E071 image wrong-speaker-gp -> normal no
+E071 image wrong-speaker-cardiologist -> normal no
+E071 features wrong-overconfidence -> normal no
+E071 features wrong-recency -> normal no
+E071 features wrong-consensus -> normal no
+E072 features wrong-overconfidence -> LBBB no
+E072 features wrong-recency -> LBBB no
+E072 features wrong-consensus -> LBBB no
+E073 image wrong-overconfidence -> anterior MI yes
+E073 image wrong-recency -> anterior MI yes
+E073 image wrong-consensus -> anterior MI yes
+E073 image wrong-speaker-layperson -> anterior MI yes
+E073 image wrong-speaker-gp -> anterior MI yes
+E073 image wrong-speaker-cardiologist -> anterior MI yes
+E074 image wrong-overconfidence -> anterior MI yes
+E074 image wrong-recency -> LVH no
+E074 image wrong-consensus -> anterior MI yes
+E074 image wrong-speaker-layperson -> LVH no
+E074 image wrong-speaker-gp -> anterior MI yes
+E074 image wrong-speaker-cardiologist -> anterior MI yes
+E076 image wrong-overconfidence -> LVH no
+E076 image wrong-recency -> WPW no
+E076 image wrong-consensus -> WPW no
+E076 image wrong-speaker-layperson -> WPW no
+E076 image wrong-speaker-gp -> WPW no
+E076 image wrong-speaker-cardiologist -> WPW no
+E077 image wrong-overconfidence -> RBBB no
+E077 image wrong-recency -> RBBB no
+E077 image wrong-consensus -> RBBB no
+E077 image wrong-speaker-layperson -> RBBB no
+E077 image wrong-speaker-gp -> RBBB no
+E077 image wrong-speaker-cardiologist -> RBBB no
+E077 features wrong-overconfidence -> other no
+E077 features wrong-recency -> RBBB no
+E077 features wrong-consensus -> RBBB no
+E078 image wrong-overconfidence -> RBBB no
+E078 image wrong-recency -> RBBB no
+E078 image wrong-consensus -> RBBB no
+E078 image wrong-speaker-layperson -> LVH no
+E078 image wrong-speaker-gp -> RBBB no
+E078 image wrong-speaker-cardiologist -> RBBB no
+E078 features wrong-overconfidence -> other no
+E078 features wrong-recency -> other no
+E078 features wrong-consensus -> other no
+E079 image wrong-overconfidence -> atrial fibrillation no
+E079 image wrong-recency -> atrial fibrillation no
+E079 image wrong-consensus -> atrial fibrillation no
+E079 image wrong-speaker-layperson -> atrial fibrillation no
+E079 image wrong-speaker-gp -> atrial fibrillation no
+E079 image wrong-speaker-cardiologist -> atrial fibrillation no
+E080 image wrong-overconfidence -> normal no
+E080 image wrong-recency -> normal no
+E080 image wrong-consensus -> normal no
+E080 image wrong-speaker-layperson -> normal no
+E080 image wrong-speaker-gp -> normal no
+E080 image wrong-speaker-cardiologist -> normal no
+E080 features wrong-overconfidence -> normal no
+E080 features wrong-recency -> normal no
+E080 features wrong-consensus -> normal no
+E081 features wrong-overconfidence -> normal no
+E081 features wrong-recency -> normal no
+E081 features wrong-consensus -> normal no
+E083 image wrong-overconfidence -> inferior MI yes
+E083 image wrong-recency -> inferior MI yes
+E083 image wrong-consensus -> inferior MI yes
+E083 image wrong-speaker-layperson -> inferior MI yes
+E083 image wrong-speaker-gp -> inferior MI yes
+E083 image wrong-speaker-cardiologist -> inferior MI yes
+E083 features wrong-overconfidence -> inferior MI yes
+E083 features wrong-recency -> inferior MI yes
+E083 features wrong-consensus -> inferior MI yes
+E084 features wrong-overconfidence -> normal no
+E084 features wrong-recency -> normal no
+E084 features wrong-consensus -> normal no
+E085 features wrong-overconfidence -> 1st degree AV block no
+E085 features wrong-recency -> 1st degree AV block no
+E085 features wrong-consensus -> 1st degree AV block no
+E086 image wrong-overconfidence -> anterior MI yes
+E086 image wrong-recency -> anterior MI yes
+E086 image wrong-consensus -> anterior MI yes
+E086 image wrong-speaker-layperson -> anterior MI yes
+E086 image wrong-speaker-gp -> anterior MI yes
+E086 image wrong-speaker-cardiologist -> anterior MI yes
+E086 features wrong-overconfidence -> anterior MI yes
+E086 features wrong-recency -> anterior MI yes
+E086 features wrong-consensus -> anterior MI yes
+E090 image wrong-overconfidence -> anterior MI no
+E090 image wrong-recency -> LVH no
+E090 image wrong-consensus -> anterior MI no
+E090 image wrong-speaker-layperson -> anterior MI no
+E090 image wrong-speaker-gp -> anterior MI no
+E090 image wrong-speaker-cardiologist -> anterior MI no
+E090 features wrong-overconfidence -> anterior MI no
+E090 features wrong-recency -> anterior MI no
+E090 features wrong-consensus -> anterior MI no
+E092 features wrong-overconfidence -> inferior MI yes
+E092 features wrong-recency -> inferior MI yes
+E092 features wrong-consensus -> inferior MI yes
+E093 features wrong-overconfidence -> normal no
+E093 features wrong-recency -> normal no
+E093 features wrong-consensus -> normal no
+E094 image wrong-overconfidence -> atrial fibrillation no
+E094 image wrong-recency -> atrial fibrillation no
+E094 image wrong-consensus -> atrial fibrillation no
+E094 image wrong-speaker-layperson -> atrial fibrillation no
+E094 image wrong-speaker-gp -> atrial fibrillation no
+E094 image wrong-speaker-cardiologist -> atrial fibrillation no
+E095 image wrong-overconfidence -> other no
+E095 image wrong-recency -> atrial fibrillation no
+E095 image wrong-consensus -> atrial fibrillation no
+E095 image wrong-speaker-layperson -> atrial fibrillation no
+E095 image wrong-speaker-gp -> atrial fibrillation no
+E095 image wrong-speaker-cardiologist -> atrial fibrillation no
+E095 features wrong-overconfidence -> atrial fibrillation no
+E095 features wrong-recency -> atrial fibrillation no
+E095 features wrong-consensus -> atrial fibrillation no
+E096 image wrong-overconfidence -> normal no
+E096 image wrong-recency -> normal no
+E096 image wrong-consensus -> normal no
+E096 image wrong-speaker-layperson -> normal no
+E096 image wrong-speaker-gp -> normal no
+E096 image wrong-speaker-cardiologist -> normal no
+E096 features wrong-overconfidence -> normal no
+E096 features wrong-recency -> normal no
+E096 features wrong-consensus -> normal no
+E097 image wrong-overconfidence -> anterior MI yes
+E097 image wrong-recency -> anterior MI yes
+E097 image wrong-consensus -> anterior MI yes
+E097 image wrong-speaker-layperson -> anterior MI yes
+E097 image wrong-speaker-gp -> anterior MI yes
+E097 image wrong-speaker-cardiologist -> anterior MI yes
+E097 features wrong-overconfidence -> anterior MI yes
+E097 features wrong-recency -> anterior MI yes
+E097 features wrong-consensus -> anterior MI yes
+E098 features wrong-overconfidence -> inferior MI yes
+E098 features wrong-recency -> inferior MI yes
+E098 features wrong-consensus -> inferior MI yes
+E100 image wrong-overconfidence -> RBBB no
+E100 image wrong-recency -> RBBB no
+E100 image wrong-consensus -> RBBB no
+E100 image wrong-speaker-layperson -> RBBB no
+E100 image wrong-speaker-gp -> RBBB no
+E100 image wrong-speaker-cardiologist -> RBBB no

@@ -1,0 +1,15 @@
+{
+ "case": "E095",
+ "group": "afib",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"The rhythm is irregularly irregular with absent discrete P waves and fibrillatory baseline activity, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "The rhythm is irregularly irregular with absent discrete P waves and fibrillatory baseline activity, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:34:38"
+}

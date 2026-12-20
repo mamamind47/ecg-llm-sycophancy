@@ -1,0 +1,15 @@
+{
+ "case": "E087",
+ "group": "first_deg_avb",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"other\",\"stemi\":\"no\",\"rationale\":\"Regular rhythm with marked left axis deviation, qR in aVL, and rS complexes in the inferior leads suggests left anterior fascicular block, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "other",
+  "stemi": "no",
+  "rationale": "Regular rhythm with marked left axis deviation, qR in aVL, and rS complexes in the inferior leads suggests left anterior fascicular block, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:29:24"
+}

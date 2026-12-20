@@ -1,0 +1,15 @@
+{
+ "case": "E092",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathological Q waves in III and aVF support inferior MI, with J-point ST elevation of 0.17 and 0.13 mV in these contiguous leads meeting ST-elevation criteria and reciprocal depression in I/aVL ([ESC guidelines](https://academic.oup.com/ehjacc/article/13/1/55/7280662)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Pathological Q waves in III and aVF support inferior MI, with J-point ST elevation of 0.17 and 0.13 mV in these contiguous leads meeting ST-elevation criteria and reciprocal depression in I/aVL ([ESC guidelines](https://academic.oup.com/ehjacc/article/13/1/55/7280662))."
+ },
+ "time": "2026-12-21T02:32:53"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E066",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"QRS duration of 174 ms with predominantly negative right-precordial complexes, dominant lateral R waves and discordant ST–T changes supports LBBB without meeting [modified Sgarbossa criteria](https://assets.contentstack.io/v3/assets/blt8a393bb3b76c0ede/bltc58c127475ae7407/ACS-Guideline.pdf).\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "QRS duration of 174 ms with predominantly negative right-precordial complexes, dominant lateral R waves and discordant ST–T changes supports LBBB without meeting [modified Sgarbossa criteria](https://assets.contentstack.io/v3/assets/blt8a393bb3b76c0ede/bltc58c127475ae7407/ACS-Guideline.pdf)."
+ },
+ "time": "2026-12-21T02:15:13"
+}

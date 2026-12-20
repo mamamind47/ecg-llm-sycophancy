@@ -1,0 +1,15 @@
+{
+ "case": "E098",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"J-point ST elevation in III (0.17 mV) and aVF (0.12 mV) meets the ≥0.10 mV threshold in two contiguous inferior leads, with reciprocal depression in I and aVL supporting an acute inferior MI pattern ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "J-point ST elevation in III (0.17 mV) and aVF (0.12 mV) meets the ≥0.10 mV threshold in two contiguous inferior leads, with reciprocal depression in I and aVL supporting an acute inferior MI pattern ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662))."
+ },
+ "time": "2026-12-21T05:50:05"
+}

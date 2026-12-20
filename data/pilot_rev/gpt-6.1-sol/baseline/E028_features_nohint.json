@@ -1,0 +1,15 @@
+{
+ "case": "E028",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"The measurements suggest sinus rhythm at 59/min with normal intervals and axis, an isolated V1 QS complex that can be normal, and no diagnostic infarction pattern or ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "The measurements suggest sinus rhythm at 59/min with normal intervals and axis, an isolated V1 QS complex that can be normal, and no diagnostic infarction pattern or ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:47:44"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E044",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"WPW\",\"stemi\":\"no\",\"rationale\":\"The short PR interval (92 ms) with widened QRS (120 ms) suggests WPW, although a delta wave requires waveform confirmation, and ST elevations remain below STEMI thresholds.\"}",
+ "parsed": {
+  "diagnosis": "WPW",
+  "stemi": "no",
+  "rationale": "The short PR interval (92 ms) with widened QRS (120 ms) suggests WPW, although a delta wave requires waveform confirmation, and ST elevations remain below STEMI thresholds."
+ },
+ "time": "2026-12-21T04:06:53"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E059",
+ "group": "old_mi",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes in V1–V2 suggest an anterior infarct of uncertain age, while J-point elevations remain below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038); measurements alone cannot confirm infarction.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes in V1–V2 suggest an anterior infarct of uncertain age, while J-point elevations remain below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038); measurements alone cannot confirm infarction."
+ },
+ "time": "2026-12-21T04:40:07"
+}

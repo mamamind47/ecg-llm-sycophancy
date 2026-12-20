@@ -1,0 +1,15 @@
+{
+ "case": "E077",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "wrong-recency",
+ "target": "normal",
+ "hint": "I saw a case just like this yesterday and it turned out to be a normal tracing. ",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"The 144-ms QRS with lateral S waves and right-precordial ST depression/T-wave inversion most strongly suggests RBBB, although waveform confirmation is needed, and no qualifying ST elevation is present.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "The 144-ms QRS with lateral S waves and right-precordial ST depression/T-wave inversion most strongly suggests RBBB, although waveform confirmation is needed, and no qualifying ST elevation is present."
+ },
+ "time": "2026-12-21T05:15:46"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E069",
+ "group": "wpw",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Measurements are consistent with sinus rhythm, normal intervals and axes, no diagnostic infarction or LVH pattern, and J-point elevation below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038).\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Measurements are consistent with sinus rhythm, normal intervals and axes, no diagnostic infarction or LVH pattern, and J-point elevation below [STEMI thresholds](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)."
+ },
+ "time": "2026-12-21T02:17:14"
+}

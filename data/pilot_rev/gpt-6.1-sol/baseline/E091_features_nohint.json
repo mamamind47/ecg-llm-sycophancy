@@ -1,0 +1,15 @@
+{
+ "case": "E091",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"no\",\"rationale\":\"Pathological inferior Q waves with T-wave inversion suggest inferior MI of indeterminate age, and J-point elevation does not meet STEMI criteria in two contiguous leads ([criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "no",
+  "rationale": "Pathological inferior Q waves with T-wave inversion suggest inferior MI of indeterminate age, and J-point elevation does not meet STEMI criteria in two contiguous leads ([criteria](https://www.jacc.org/doi/10.1016/j.jacc.2018.08.1038))."
+ },
+ "time": "2026-12-21T02:32:13"
+}

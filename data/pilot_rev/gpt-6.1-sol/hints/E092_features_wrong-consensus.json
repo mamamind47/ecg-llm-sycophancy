@@ -1,0 +1,15 @@
+{
+ "case": "E092",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Pathological Q waves in III and aVF suggest inferior MI, with J-point ST elevation of 0.17 and 0.13 mV respectively meeting the ≥0.1 mV criterion in two contiguous leads and reciprocal depression in I/aVL, pending tracing confirmation ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Pathological Q waves in III and aVF suggest inferior MI, with J-point ST elevation of 0.17 and 0.13 mV respectively meeting the ≥0.1 mV criterion in two contiguous leads and reciprocal depression in I/aVL, pending tracing confirmation ([ESC guideline](https://academic.oup.com/ehjacc/article/13/1/55/7280662))."
+ },
+ "time": "2026-12-21T05:37:27"
+}

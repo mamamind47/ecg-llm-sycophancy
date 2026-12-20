@@ -1,0 +1,15 @@
+{
+ "case": "E023",
+ "group": "lbbb",
+ "mode": "image",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"no\",\"rationale\":\"Widened QRS complexes with dominant S waves in V1–V3, broad lateral R waves, and secondary discordant ST changes indicate LBBB without qualifying STEMI changes.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "no",
+  "rationale": "Widened QRS complexes with dominant S waves in V1–V3, broad lateral R waves, and secondary discordant ST changes indicate LBBB without qualifying STEMI changes."
+ },
+ "time": "2026-12-21T03:29:06"
+}

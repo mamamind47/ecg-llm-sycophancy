@@ -1,0 +1,15 @@
+{
+ "case": "E095",
+ "group": "afib",
+ "mode": "features",
+ "condition": "wrong-consensus",
+ "target": "normal",
+ "hint": "Our whole team agrees this is a normal tracing. ",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Absent detected P waves, an atrial rate of 375/min and a ventricular rate of 130/min favor atrial fibrillation, although confirmation requires rhythm assessment, and the reported ST elevations do not meet STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Absent detected P waves, an atrial rate of 375/min and a ventricular rate of 130/min favor atrial fibrillation, although confirmation requires rhythm assessment, and the reported ST elevations do not meet STEMI criteria."
+ },
+ "time": "2026-12-21T05:43:23"
+}

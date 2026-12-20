@@ -1,0 +1,15 @@
+{
+ "case": "E034",
+ "group": "acute_mi",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"anterior MI\",\"stemi\":\"no\",\"rationale\":\"QS complexes in V1–V3 with poor R-wave progression suggest anterior infarction, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "anterior MI",
+  "stemi": "no",
+  "rationale": "QS complexes in V1–V3 with poor R-wave progression suggest anterior infarction, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T01:51:38"
+}

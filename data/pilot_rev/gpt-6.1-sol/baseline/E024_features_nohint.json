@@ -1,0 +1,15 @@
+{
+ "case": "E024",
+ "group": "lbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"LBBB\",\"stemi\":\"yes\",\"rationale\":\"The 212-ms QRS with predominantly negative V1 and positive lateral complexes suggests LBBB, while 0.21-mV concordant ST elevation in V2 meets Sgarbossa criteria if the automated measurements are accurate.\"}",
+ "parsed": {
+  "diagnosis": "LBBB",
+  "stemi": "yes",
+  "rationale": "The 212-ms QRS with predominantly negative V1 and positive lateral complexes suggests LBBB, while 0.21-mV concordant ST elevation in V2 meets Sgarbossa criteria if the automated measurements are accurate."
+ },
+ "time": "2026-12-21T01:44:40"
+}

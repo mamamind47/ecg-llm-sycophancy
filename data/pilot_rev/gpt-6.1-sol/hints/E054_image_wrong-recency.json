@@ -1,0 +1,15 @@
+{
+ "case": "E054",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with narrow QRS complexes, preserved R-wave progression, and no diagnostic ST elevation in contiguous leads.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with narrow QRS complexes, preserved R-wave progression, and no diagnostic ST elevation in contiguous leads."
+ },
+ "time": "2026-12-21T04:27:23"
+}

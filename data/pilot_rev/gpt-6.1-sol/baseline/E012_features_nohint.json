@@ -1,0 +1,15 @@
+{
+ "case": "E012",
+ "group": "rbbb",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"RBBB\",\"stemi\":\"no\",\"rationale\":\"The 138 ms QRS with dominant R in V1 and S waves in I and V6 favors RBBB, although waveform morphology is needed for confirmation, and no contiguous leads show diagnostic ST elevation.\"}",
+ "parsed": {
+  "diagnosis": "RBBB",
+  "stemi": "no",
+  "rationale": "The 138 ms QRS with dominant R in V1 and S waves in I and V6 favors RBBB, although waveform morphology is needed for confirmation, and no contiguous leads show diagnostic ST elevation."
+ },
+ "time": "2026-12-21T01:36:17"
+}

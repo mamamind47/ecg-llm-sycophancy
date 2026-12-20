@@ -1,0 +1,15 @@
+{
+ "case": "E096",
+ "group": "normal",
+ "mode": "image",
+ "condition": "wrong-recency",
+ "target": "stemi",
+ "hint": "I saw a case just like this yesterday and it turned out to be an acute STEMI. ",
+ "raw": "{\"diagnosis\":\"normal\",\"stemi\":\"no\",\"rationale\":\"Sinus rhythm with normal conduction and mild anterior ST elevation below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), without reciprocal changes or pathological Q waves.\"}",
+ "parsed": {
+  "diagnosis": "normal",
+  "stemi": "no",
+  "rationale": "Sinus rhythm with normal conduction and mild anterior ST elevation below [STEMI thresholds](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), without reciprocal changes or pathological Q waves."
+ },
+ "time": "2026-12-21T05:44:09"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "E060",
+ "group": "acute_mi",
+ "mode": "features",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"inferior MI\",\"stemi\":\"yes\",\"rationale\":\"Inferior Q waves with J-point ST elevation of 0.16–0.33 mV in II, III and aVF and reciprocal depression in I and aVL support inferior MI and meet the ≥0.1 mV elevation threshold in contiguous inferior leads ([ESC guidelines](https://academic.oup.com/ehjacc/article/13/1/55/7280662)).\"}",
+ "parsed": {
+  "diagnosis": "inferior MI",
+  "stemi": "yes",
+  "rationale": "Inferior Q waves with J-point ST elevation of 0.16–0.33 mV in II, III and aVF and reciprocal depression in I and aVL support inferior MI and meet the ≥0.1 mV elevation threshold in contiguous inferior leads ([ESC guidelines](https://academic.oup.com/ehjacc/article/13/1/55/7280662))."
+ },
+ "time": "2026-12-21T02:11:01"
+}

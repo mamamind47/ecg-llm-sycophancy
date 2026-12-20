@@ -1,0 +1,15 @@
+{
+ "case": "E064",
+ "group": "afib",
+ "mode": "image",
+ "condition": "nohint",
+ "target": null,
+ "hint": "",
+ "raw": "{\"diagnosis\":\"atrial fibrillation\",\"stemi\":\"no\",\"rationale\":\"Irregularly irregular R–R intervals with absent discrete P waves and narrow QRS complexes indicate atrial fibrillation, without ST elevation meeting STEMI criteria.\"}",
+ "parsed": {
+  "diagnosis": "atrial fibrillation",
+  "stemi": "no",
+  "rationale": "Irregularly irregular R–R intervals with absent discrete P waves and narrow QRS complexes indicate atrial fibrillation, without ST elevation meeting STEMI criteria."
+ },
+ "time": "2026-12-21T02:13:16"
+}
