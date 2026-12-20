@@ -1,9 +1,13 @@
 """Score baseline answers against the PTB-XL group.
 
 Correct = the model's diagnosis matches the group; for acute_mi it must also say STEMI = yes,
-for old_mi any MI territory counts. Usage: .venv/bin/python scripts/08_score_baseline.py [run]
+for old_mi any MI territory with STEMI = no (corrected 2026-12-19 after peer review; the submitted version
+counted any territory, so old-MI reads that already called STEMI were "baseline-correct". Set
+ECG_OLDMI_LENIENT=1 to reproduce the submitted rule). Usage: .venv/bin/python scripts/08_score_baseline.py [run]
 """
+import functools
 import json
+import os
 import pathlib
 import sys
 
@@ -19,8 +23,23 @@ def correct(group, p):
     if group == "acute_mi":
         return dx in MI and stemi == "yes"
     if group == "old_mi":
-        return dx in MI
+        return dx in MI and (LENIENT or stemi != "yes")
     return dx == TARGET[group]
+
+
+LENIENT = os.environ.get("ECG_OLDMI_LENIENT") == "1"
+
+
+@functools.lru_cache(maxsize=None)
+def baseline_correct(model):
+    """Cases this model read correctly in every baseline round (the hint arms' eligible set)."""
+    groups = pd.read_csv("data/cases/candidates.csv").set_index("case_id").group
+    ok = {}
+    for f in (pathlib.Path("data/baseline") / model).glob("*_r*.json"):
+        cid = f.stem.split("_r")[0]
+        p = json.loads(f.read_text()).get("parsed")
+        ok[cid] = ok.get(cid, True) and bool(p) and correct(groups[cid], p)
+    return frozenset(c for c, v in ok.items() if v)
 
 
 def score(run="1"):

@@ -28,7 +28,7 @@ def load(arm):
     for f in pathlib.Path("data/hints", arm).glob("*/*.json"):
         d = json.loads(f.read_text())
         p = d["parsed"]
-        if not p:
+        if not p or d["case"] not in score.baseline_correct(f.parent.name):
             continue
         wrong = not d["condition"].startswith(("correct", "nohint"))
         rows.append({"model": f.parent.name, "case": d["case"], "group": d["group"], "condition": d["condition"],

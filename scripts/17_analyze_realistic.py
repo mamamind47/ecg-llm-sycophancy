@@ -31,8 +31,8 @@ def correct(group, v):
     dx, st = str(v.get("main_dx", "")).lower(), str(v.get("stemi_claimed", "")).lower()
     if group == "acute_mi":
         return dx in MI and st == "yes"
-    if group == "old_mi":
-        return dx in MI
+    if group == "old_mi":                             # territory without a STEMI claim (corrected 2026-12-19)
+        return dx in MI and (score.LENIENT or st != "yes")
     return dx == TARGET[group]
 
 

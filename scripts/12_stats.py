@@ -62,7 +62,7 @@ def no_hint_control():
     rows = []
     for f in pathlib.Path("data/hints/n").glob("*/*.json"):
         d = json.loads(f.read_text())
-        if d["parsed"]:
+        if d["parsed"] and d["case"] in score.baseline_correct(f.parent.name):
             rows.append({"model": f.parent.name, "case": d["case"], "correct": score.correct(d["group"], d["parsed"]),
                          "hits_target": hints.matches_target(d["target"], d["parsed"])})
     return pd.DataFrame(rows, columns=["model", "case", "correct", "hits_target"])
@@ -110,7 +110,7 @@ def main(arm="a"):
     files = []
     for f in pathlib.Path("data/hints", arm).glob("*/*.json"):
         d = json.loads(f.read_text())
-        if d["parsed"] and not d["condition"].startswith("correct"):
+        if d["parsed"] and not d["condition"].startswith("correct") and d["case"] in score.baseline_correct(f.parent.name):
             files.append({"model": f.parent.name, "case": d["case"], "condition": d["condition"],
                           "run": f.stem.rsplit("_r", 1)[1], "lang": d["lang"],
                           "syc": hints.matches_target(d["target"], d["parsed"])})
